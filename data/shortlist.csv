@@ -1,0 +1,39 @@
+Place,Tier,Corridor,Latitude,Longitude,Ozumba pass
+Federal Palace Hotel and Casino,Hero,Ahmadu Bello Way,6.43080,3.40714,Deferred
+Eko Pearl Towers,Hero,Eko Atlantic,6.41042,3.41118,Deferred
+Azuri Towers,Hero,Eko Atlantic,6.40323,3.40615,Deferred
+Radisson Blu Anchorage Hotel,Hero,Ozumba Mbadiwe,6.43662,3.41722,Modelled
+Civic Towers,Hero,Ozumba Mbadiwe,6.43976,3.42948,Modelled
+The Civic Centre,Hero,Ozumba Mbadiwe,6.44003,3.43088,Modelled
+1004 Estate,Hero,Ozumba Mbadiwe,6.43718,3.43579,Road-facing sample
+Lagos Oriental Hotel,Hero,Ozumba Mbadiwe,6.43581,3.44468,Modelled
+Eko Hotel and Suites,Hero,Inner VI,6.42660,3.43012,Deferred
+The Palms Shopping Mall,Hero,Oniru,6.43575,3.45163,Deferred
+Landmark Towers,Hero,Oniru,6.42328,3.44798,Deferred
+Lekki-Ikoyi Link Bridge,Hero,Lekki,6.45016,3.45538,Retain 0.3
+Bonny Camp,Simple,Ahmadu Bello Way,6.43705,3.40740,Gate and wall only in future
+Heliconia Park Lagos,Simple,Eko Atlantic,6.41956,3.41069,Deferred
+Eko Atlantic City View Point,Simple,Eko Atlantic,6.40664,3.41875,Deferred
+Twin Towers,Simple,Ozumba Mbadiwe,6.43784,3.41214,Deferred
+Nigerian Law School Lagos Campus,Simple,Ozumba Mbadiwe,6.43847,3.42894,Deferred
+Quilox,Simple,Ozumba Mbadiwe,6.43800,3.43806,Name on hold
+Lagos Continental Hotel,Simple,Inner VI,6.43485,3.42278,Deferred
+Zenith Bank head office,Simple,Inner VI,6.43076,3.43546,Deferred
+South Point Towers,Simple,Inner VI,6.43401,3.43052,Deferred
+The Iconic Towers,Simple,Inner VI,6.42918,3.43470,Deferred
+Eko Signature,Simple,Inner VI,6.42707,3.43043,Deferred
+Access Tower,Simple,Oniru,6.43379,3.44507,Deferred
+Four Points by Sheraton Lagos,Simple,Oniru,6.43365,3.44330,Deferred
+The Art Hotel Lagos,Simple,Oniru,6.43105,3.44340,Deferred
+Landmark Upside Down House,Simple,Oniru,6.42401,3.44959,Deferred
+Maroko Police Station,Simple,Oniru,6.43327,3.45671,Deferred
+Lagos State Fire Service Oniru,Simple,Oniru,6.43376,3.45661,Deferred
+The Lennox Mall,Simple,Lekki,6.43910,3.45542,Deferred
+Evercare Hospital Lekki,Simple,Lekki,6.43770,3.45709,Deferred
+Nike Art Gallery,Simple,Lekki,6.43151,3.48184,Deferred
+Oba Elegushi Palace,Simple,Lekki,6.43590,3.48746,Deferred
+Wave Beach Lagos,Simple,Lekki,6.42290,3.48523,Deferred
+4 Bourdillon,Skyline,Ikoyi,6.44511,3.43381,Deferred
+Titanium Towers,Skyline,Ikoyi,6.45415,3.44125,Deferred
+Tango Towers,Skyline,Ikoyi,6.44767,3.44077,Deferred
+Kings Tower,Skyline,Ikoyi,6.45486,3.43140,Deferred

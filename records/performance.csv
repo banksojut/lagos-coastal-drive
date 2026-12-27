@@ -1,0 +1,21 @@
+build,device,browser,renderer,tier,width,height,route,metres,heading,labels,weather,run,warmup_s,duration_s,frames,fps,p95_ms,calls,triangles,instances,passes,notes
+0.6.1,"cloud workspace, 2 CPU cores, no GPU",Chrome,llvmpipe software,Low,800,450,20,2280,eastbound,off,dry,1,2.5,12,,4.53,,,,,,software diagnostic only
+0.6.2,"cloud workspace, 2 CPU cores, no GPU",Chrome,llvmpipe software,Low,800,450,20,2280,eastbound,off,dry,1,2.5,12,,7.26,,,,,,software diagnostic only
+0.7.0,"cloud workspace, 2 CPU cores, no GPU",Chrome,llvmpipe software,Low,800,450,20,2280,eastbound,off,dry,1,2.5,12,,7.49,,,,,,software diagnostic only
+0.6.2,cloud workspace,Chrome,software,Low,800,450,20,300,eastbound,off,dry,,,,,,,363,184109,4526,,123 ms per frame
+0.6.2,cloud workspace,Chrome,software,Low,800,450,20,974,eastbound,off,dry,,,,,,,423,266099,8482,,118 ms per frame
+0.6.2,cloud workspace,Chrome,software,Low,800,450,20,1500,eastbound,off,dry,,,,,,,448,304444,12728,,117 ms per frame
+0.6.2,cloud workspace,Chrome,software,Low,800,450,20,2280,eastbound,off,dry,,,,,,,411,292918,12805,,138 ms per frame
+0.6.2,cloud workspace,Chrome,software,Low,800,450,20,2600,eastbound,off,dry,,,,,,,389,277196,12722,,141 ms per frame
+0.6.2,cloud workspace,Chrome,software,Low,800,450,20,3100,eastbound,off,dry,,,,,,,374,227245,8590,,145 ms per frame
+0.6.2,cloud workspace,Chrome,software,Low,800,450,20,3800,eastbound,off,dry,,,,,,,356,166156,3826,,105 ms per frame
+0.6.2,cloud workspace,Chrome,software,Low,800,450,20,4230,eastbound,off,dry,,,,,,,343,175641,3762,,103 ms per frame
+0.7.0,cloud workspace,Chrome,software,Low,800,450,20,300,eastbound,off,dry,,,,,,,374,227124,2912,,132 ms per frame
+0.7.0,cloud workspace,Chrome,software,Low,800,450,20,974,eastbound,off,dry,,,,,,,444,339446,7139,,125 ms per frame
+0.7.0,cloud workspace,Chrome,software,Low,800,450,20,1500,eastbound,off,dry,,,,,,,471,362715,11081,,127 ms per frame
+0.7.0,cloud workspace,Chrome,software,Low,800,450,20,2280,eastbound,off,dry,,,,,,,433,317645,10740,,135 ms per frame
+0.7.0,cloud workspace,Chrome,software,Low,800,450,20,2600,eastbound,off,dry,,,,,,,406,298719,10602,,148 ms per frame
+0.7.0,cloud workspace,Chrome,software,Low,800,450,20,3100,eastbound,off,dry,,,,,,,402,257344,7196,,139 ms per frame
+0.7.0,cloud workspace,Chrome,software,Low,800,450,20,3800,eastbound,off,dry,,,,,,,435,231916,3562,,109 ms per frame
+0.7.0,cloud workspace,Chrome,software,Low,800,450,20,4230,eastbound,off,dry,,,,,,,427,216578,3152,,117 ms per frame
+0.7.0,ANDROID PHONE,Chrome,,Low,,,,,,,,,,,,,,,,,,PENDING: three runs of Test FPS

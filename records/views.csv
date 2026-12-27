@@ -1,0 +1,7 @@
+view_id,build,route,metres,heading,pose,weather,time,tier,resolution,traffic_state,filename
+V1,0.7.0,20,,"westbound, alongside, x 1960",chase,dry,day,Low,960x540,seed 77,evidence/v0.7.0/blind/view-1.jpg
+V2,0.7.0,20,,"eastbound, approach, route 20 at 2,060 m",chase,dry,day,Low,960x540,seed 77,evidence/v0.7.0/blind/view-2.jpg
+V3,0.7.0,20,,"westbound, departure, x 1600",chase,dry,day,Low,960x540,seed 77,evidence/v0.7.0/blind/view-3.jpg
+V4,0.7.0,20,,"eastbound, departure, 2,700 m",chase,dry,day,Low,960x540,seed 77,evidence/v0.7.0/blind/view-4.jpg
+V5,0.7.0,20,,"westbound, approach, x 2250",chase,dry,day,Low,960x540,seed 77,evidence/v0.7.0/blind/view-5.jpg
+V6,0.7.0,20,,"eastbound, alongside, 2,440 m",chase,dry,day,Low,960x540,seed 77,evidence/v0.7.0/blind/view-6.jpg

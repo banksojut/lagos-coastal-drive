@@ -1,0 +1,4 @@
+{"type":"FeatureCollection","name":"toll_plazas","attribution":"© OpenStreetMap contributors, ODbL 1.0 (https://opendatacommons.org/licenses/odbl/1-0/)","features":[
+{"type":"Feature","properties":{"name":"Admiralty Toll Plaza"},"geometry":{"type":"Polygon","coordinates":[[[3.447023,6.436387],[3.447167,6.436414],[3.447393,6.435482],[3.447366,6.435473],[3.447023,6.436387]]]}},
+{"type":"Feature","properties":{"name":"Lekki-Ikoyi Bridge Toll Booth"},"geometry":{"type":"Polygon","coordinates":[[[3.459398,6.448352],[3.459516,6.44827],[3.459696,6.448514],[3.459579,6.448605],[3.459398,6.448352]]]}}
+]}

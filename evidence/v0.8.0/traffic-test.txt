@@ -1,0 +1,15 @@
+{"at":"Admiralty Way","cars":46,"same":17.9,"opposite":10.4,"kmh":26,"stopped":"12%","overlap":"0%","offRoad":"0%","red":0}
+{"at":"Freedom Way","cars":46,"same":13.1,"opposite":18.7,"kmh":31,"stopped":"4%","overlap":"0.1%","offRoad":"0%","red":0}
+{"at":"Bourdillon Road","cars":46,"same":22.2,"opposite":18.3,"kmh":31,"stopped":"4%","overlap":"0%","offRoad":"0%","red":0}
+{"at":"Awolowo Road","cars":46,"same":16.1,"opposite":18,"kmh":23,"stopped":"15%","overlap":"0.6%","offRoad":"0%","red":0}
+{"at":"Alfred Rewane Road","cars":46,"same":12.7,"opposite":6.8,"kmh":34,"stopped":"5%","overlap":"0.1%","offRoad":"0%","red":0}
+{"at":"Akin Adesola Street","cars":46,"same":12.4,"opposite":24.4,"kmh":31,"stopped":"5%","overlap":"0%","offRoad":"0%","red":0}
+{"at":"Adeola Odeku Street","cars":46,"same":15.9,"opposite":16.7,"kmh":25,"stopped":"9%","overlap":"0%","offRoad":"0%","red":0}
+{"at":"Ajose Adeogun Street","cars":46,"same":22.5,"opposite":16.5,"kmh":25,"stopped":"5%","overlap":"0%","offRoad":"0%","red":0}
+{"at":"Ahmadu Bello Way","cars":46,"same":11.9,"opposite":10.4,"kmh":22,"stopped":"19%","overlap":"1.5%","offRoad":"0%","red":0}
+{"at":"Adetokunbo Ademola Street","cars":46,"same":20.9,"opposite":17.1,"kmh":28,"stopped":"7%","overlap":"0%","offRoad":"0%","red":0}
+{"at":"Broad Street","cars":46,"same":13.6,"opposite":16.2,"kmh":25,"stopped":"24%","overlap":"3%","offRoad":"0%","red":0}
+{"at":"Old Marina Street","cars":46,"same":23.5,"opposite":19.5,"kmh":41,"stopped":"3%","overlap":"0%","offRoad":"0%","red":0}
+{"at":"Obalende Road","cars":46,"same":25.7,"opposite":16.7,"kmh":27,"stopped":"9%","overlap":"0%","offRoad":"0%","red":0}
+{"metres":5485,"offRoadFrames":0,"longestStandstill_s":2.6,"streets":["Bourdillon Road","Oyinkan Abayomi Drive","Alexander Avenue","Alexander Roundabout","Onikoyi Road","Turnbull Road","Gerrard Road","Texaco Lane","Parkview Estate","Ikoyi Crescent","Alfred Rewane Road","Osborne Road","Modupe Alakija Crescent","Oba Adeyinka Oyekan Avenue"]}
+Traffic and free-drive checks passed
