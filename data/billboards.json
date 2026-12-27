@@ -1,0 +1,917 @@
+{
+ "version": "0.8.0",
+ "units": "metres",
+ "yaw": "direction the face looks, atan2(x,z), degrees offsets per face",
+ "structures": [
+  {
+   "id": "BP-FALOMO",
+   "refs": [
+    "B01"
+   ],
+   "lead": [
+    1432,
+    -2296
+   ],
+   "faces": [
+    {
+     "w": 18,
+     "h": 6,
+     "yaw": 0,
+     "kind": "led"
+    },
+    {
+     "w": 18,
+     "h": 6,
+     "yaw": 180,
+     "kind": "led"
+    }
+   ],
+   "clear": 7,
+   "support": "twin",
+   "confidence": "medium",
+   "sizeBasis": "listed",
+   "note": "Listed as double-faced, opposite MTN Plaza, facing traffic from Ikoyi. Exact footing not surveyed.",
+   "evidence": "https://www.directory.lasaa.lg.gov.ng/en/billboard-site/led-billboard-at-falomo-roundabout",
+   "date": "2026-12",
+   "from": [
+    1560,
+    -2540
+   ]
+  },
+  {
+   "id": "BP-REWANE",
+   "refs": [
+    "B02"
+   ],
+   "lead": [
+    1668,
+    -2835
+   ],
+   "faces": [
+    {
+     "w": 10.8,
+     "h": 4.8,
+     "yaw": 0,
+     "kind": "led"
+    },
+    {
+     "w": 10.8,
+     "h": 4.8,
+     "yaw": 180,
+     "kind": "led"
+    }
+   ],
+   "clear": 6,
+   "support": "mono",
+   "confidence": "low",
+   "sizeBasis": "listed",
+   "note": "Listing gives the road and direction only; position along the road is an estimate.",
+   "evidence": "https://alternativeadverts.com/billboards-in-lagos/led-billboard-along-alfred-rewane-road-enroute-falomo-road-ikoyi-lagos-state/",
+   "date": "2025-06",
+   "from": [
+    1760,
+    -3130
+   ]
+  },
+  {
+   "id": "BP-GERRARD",
+   "refs": [
+    "B03"
+   ],
+   "lead": [
+    2112,
+    -4046
+   ],
+   "faces": [
+    {
+     "w": 7,
+     "h": 15,
+     "yaw": 0,
+     "kind": "led"
+    }
+   ],
+   "clear": 5.5,
+   "support": "mono",
+   "confidence": "low",
+   "sizeBasis": "listed",
+   "note": "Portrait at the junction of Alfred Rewane Road (Kingsway) and Gerrard Road. Listing says 15x7, read as 15 m high, and \"FTF Falomo\", read as facing traffic from Falomo. Direction and footing are not confirmed.",
+   "evidence": "https://oxbillboards.com/billboards/mega-led-billboard-along-kingsway-road-by-gerrard-junction-ftf-falomo-ikoyi-lagos/",
+   "date": "2026-12",
+   "from": [
+    2050,
+    -3930
+   ]
+  },
+  {
+   "id": "BP-OSBORNE",
+   "refs": [
+    "B04"
+   ],
+   "lead": [
+    700,
+    -4080
+   ],
+   "faces": [
+    {
+     "w": 7.6,
+     "h": 3.7,
+     "yaw": 0,
+     "kind": "led"
+    },
+    {
+     "w": 7.6,
+     "h": 3.7,
+     "yaw": 180,
+     "kind": "led"
+    }
+   ],
+   "clear": 5.5,
+   "support": "mono",
+   "confidence": "low",
+   "sizeBasis": "listed for the nearby Foreshore board",
+   "note": "Osborne Heights itself was not located on the map. Placed on Osborne Road by the Foreshore Estate listing.",
+   "evidence": "https://www.outdoors.ng/billboard-in-lagos?page=88",
+   "date": "2026-12",
+   "from": [
+    1300,
+    -4215
+   ],
+   "road": "Osborne Road"
+  },
+  {
+   "id": "BP-ALEXANDER-CUBE",
+   "refs": [
+    "B05"
+   ],
+   "lead": [
+    3890,
+    -2901
+   ],
+   "faces": [
+    {
+     "w": 8.32,
+     "h": 6.4,
+     "yaw": 0,
+     "kind": "led"
+    },
+    {
+     "w": 8.32,
+     "h": 6.4,
+     "yaw": 90,
+     "kind": "led"
+    },
+    {
+     "w": 8.32,
+     "h": 6.4,
+     "yaw": 180,
+     "kind": "led"
+    },
+    {
+     "w": 8.32,
+     "h": 6.4,
+     "yaw": 270,
+     "kind": "led"
+    }
+   ],
+   "clear": 5.5,
+   "support": "cube",
+   "confidence": "medium",
+   "sizeBasis": "listed",
+   "note": "Four faces, listed separately from the portrait 3D screen, so B05 and B06 are two structures. Centre of the island assumed.",
+   "evidence": "https://oxbillboards.com/billboards/4-face-cube-led-billboard-at-alexander-roundabout-ikoyi-lagos/",
+   "date": "2026-12",
+   "mode": "fixed",
+   "yaw": 0.55
+  },
+  {
+   "id": "BP-ALEXANDER-3D",
+   "refs": [
+    "B06"
+   ],
+   "lead": [
+    3958,
+    -2872
+   ],
+   "faces": [
+    {
+     "w": 14,
+     "h": 18,
+     "yaw": 0,
+     "kind": "led3d"
+    }
+   ],
+   "clear": 4.5,
+   "support": "twin",
+   "confidence": "medium",
+   "sizeBasis": "listed",
+   "note": "Listed 14x18 portrait before the Link Bridge plaza. Verge assumed on the bridge side.",
+   "evidence": "https://oxbillboards.com/billboards/premium-3d-led-billboard-at-alexander-roundabout-before-lekki-ikoyi-link-bridge-toll-plaza-lagos/",
+   "date": "2026-12",
+   "from": [
+    3780,
+    -2905
+   ]
+  },
+  {
+   "id": "BP-BONNY",
+   "refs": [
+    "B07"
+   ],
+   "lead": [
+    -640,
+    -1580
+   ],
+   "faces": [
+    {
+     "w": 14.08,
+     "h": 3.84,
+     "yaw": 0,
+     "kind": "led3d"
+    }
+   ],
+   "clear": 6.5,
+   "support": "twin",
+   "confidence": "medium",
+   "sizeBasis": "listed",
+   "note": "By the Stanbic IBTC head office, mapped at -626,-1656.",
+   "evidence": "https://alternativeadverts.com/",
+   "date": "2026-12",
+   "nearDeck": 1,
+   "from": [
+    -560,
+    -1470
+   ]
+  },
+  {
+   "id": "BP-FEDPALACE",
+   "refs": [
+    "B08"
+   ],
+   "lead": [
+    -640,
+    -900
+   ],
+   "faces": [
+    {
+     "w": 18,
+     "h": 6,
+     "yaw": 0,
+     "kind": "led"
+    },
+    {
+     "w": 18,
+     "h": 6,
+     "yaw": 180,
+     "kind": "led"
+    }
+   ],
+   "clear": 6,
+   "support": "twin",
+   "confidence": "low",
+   "sizeBasis": "estimated",
+   "note": "Road and hotel confirmed; no listing found for this exact board. Size is that of the other Ahmadu Bello Way LEDs.",
+   "evidence": "https://www.outdoors.ng/",
+   "date": "2026-12",
+   "from": [
+    -420,
+    -560
+   ],
+   "road": "Ahmadu Bello Way"
+  },
+  {
+   "id": "BP-ODEKU",
+   "refs": [
+    "B09"
+   ],
+   "lead": [
+    -548,
+    -718
+   ],
+   "faces": [
+    {
+     "w": 9.92,
+     "h": 3.52,
+     "yaw": 0,
+     "kind": "led"
+    }
+   ],
+   "clear": 6,
+   "support": "mono",
+   "confidence": "medium",
+   "sizeBasis": "listed",
+   "note": "At the signalled junction, facing toward Eko Hotel.",
+   "evidence": "https://alternativeadverts.com/",
+   "date": "2026-11",
+   "from": [
+    -505,
+    -600
+   ]
+  },
+  {
+   "id": "BP-GANTRY-ADESOLA",
+   "refs": [
+    "B10"
+   ],
+   "lead": [
+    1100,
+    -30
+   ],
+   "faces": [
+    {
+     "w": 12,
+     "h": 4,
+     "yaw": 0,
+     "kind": "led"
+    },
+    {
+     "w": 12,
+     "h": 4,
+     "yaw": 180,
+     "kind": "led"
+    }
+   ],
+   "clear": 6.2,
+   "support": "gantry",
+   "confidence": "high",
+   "sizeBasis": "listed",
+   "note": "Overhead double-faced gantry just north of Ahmadu Bello Way; three operators agree.",
+   "evidence": "https://oxbillboards.com/billboards/led-billboard-on-akin-adesola-road-victoria-island-lagos/",
+   "date": "2026-12",
+   "mode": "gantry",
+   "road": "Akin Adesola Street"
+  },
+  {
+   "id": "BP-GANTRY-EKO",
+   "refs": [
+    "B11"
+   ],
+   "lead": [
+    1737,
+    -560
+   ],
+   "faces": [
+    {
+     "w": 12,
+     "h": 4,
+     "yaw": 0,
+     "kind": "led"
+    },
+    {
+     "w": 12,
+     "h": 4,
+     "yaw": 180,
+     "kind": "led"
+    }
+   ],
+   "clear": 6.2,
+   "support": "gantry",
+   "confidence": "medium",
+   "sizeBasis": "listed",
+   "note": "Overhead double-faced gantry by Eko Hotel.",
+   "evidence": "https://alternativeadverts.com/",
+   "date": "2026-12",
+   "mode": "gantry",
+   "road": "Adetokunbo Ademola Street"
+  },
+  {
+   "id": "BP-GANTRY-COLE",
+   "refs": [
+    "B12"
+   ],
+   "lead": [
+    1842,
+    -1180
+   ],
+   "faces": [
+    {
+     "w": 12,
+     "h": 4,
+     "yaw": 0,
+     "kind": "led"
+    },
+    {
+     "w": 12,
+     "h": 4,
+     "yaw": 180,
+     "kind": "led"
+    }
+   ],
+   "clear": 6.2,
+   "support": "gantry",
+   "confidence": "high",
+   "sizeBasis": "listed",
+   "note": "Overhead double-faced gantry at the Bishop Aboyade Cole junction.",
+   "evidence": "https://alternativeadverts.com/",
+   "date": "2026-12",
+   "mode": "gantry",
+   "road": "Adetokunbo Ademola Street"
+  },
+  {
+   "id": "BP-CIVIC",
+   "refs": [
+    "B13",
+    "B14"
+   ],
+   "lead": [
+    1840,
+    -1774
+   ],
+   "faces": [
+    {
+     "w": 7.68,
+     "h": 9.8,
+     "yaw": 0,
+     "kind": "led"
+    }
+   ],
+   "clear": 6,
+   "support": "twin",
+   "confidence": "medium",
+   "sizeBasis": "listed",
+   "note": "Published GPS 6.439441,3.430632. B13 and B14 both describe a screen opposite the Civic Centre facing VI traffic at this junction; treated as one.",
+   "evidence": "https://outdoor.transposeservices.com/",
+   "date": "2026-12",
+   "from": [
+    1760,
+    -1782
+   ]
+  },
+  {
+   "id": "BP-ADMIRALTY-TOLL",
+   "refs": [
+    "B15",
+    "B16"
+   ],
+   "lead": [
+    3673,
+    -1386
+   ],
+   "faces": [
+    {
+     "w": 60,
+     "h": 6.4,
+     "yaw": 0,
+     "kind": "led"
+    },
+    {
+     "w": 60,
+     "h": 6.4,
+     "yaw": 180,
+     "kind": "led"
+    }
+   ],
+   "clear": 9.4,
+   "support": "canopy",
+   "confidence": "high",
+   "sizeBasis": "listed; matches 2017 aerial footage",
+   "note": "Long screen on the plaza roof, both directions. The Oriental approach listing describes this same screen.",
+   "evidence": "https://alternativeadverts.com/",
+   "date": "2026-12",
+   "mode": "fixed",
+   "yaw": -1.32
+  },
+  {
+   "id": "BP-GATEWAY",
+   "refs": [
+    "B17"
+   ],
+   "lead": [
+    4687,
+    -1517
+   ],
+   "faces": [
+    {
+     "w": 5.76,
+     "h": 8.64,
+     "yaw": 0,
+     "kind": "led"
+    }
+   ],
+   "clear": 4.5,
+   "support": "mono",
+   "confidence": "high",
+   "sizeBasis": "listed",
+   "note": "Published GPS 6.437117,3.456371, by the Phase 1 first gate.",
+   "evidence": "https://elev8.com.ng/",
+   "date": "2026-12",
+   "from": [
+    4600,
+    -1430
+   ]
+  },
+  {
+   "id": "BP-MAYOR",
+   "refs": [
+    "B18"
+   ],
+   "lead": [
+    4530,
+    -2271
+   ],
+   "faces": [
+    {
+     "w": 5,
+     "h": 8,
+     "yaw": 0,
+     "kind": "led"
+    },
+    {
+     "w": 6,
+     "h": 10,
+     "yaw": 180,
+     "kind": "static"
+    }
+   ],
+   "clear": 4.5,
+   "support": "mono",
+   "confidence": "low",
+   "sizeBasis": "listed for the substitute board",
+   "note": "The Mayor was not found on any map. This is the double-sided portrait pair listed on Admiralty Way at 6.4439368,3.4549539 and may be a different board.",
+   "evidence": "https://alternativeadverts.com/billboards-advertising-in-lagos/static-portrait-billboard-lekki-admiralty-way-mymart-supermarket-lagos/",
+   "date": "2026-06",
+   "from": [
+    4700,
+    -1700
+   ]
+  },
+  {
+   "id": "BP-ZENITH",
+   "refs": [
+    "B19"
+   ],
+   "lead": [
+    4612,
+    -1478
+   ],
+   "faces": [
+    {
+     "w": 3,
+     "h": 10,
+     "yaw": 0,
+     "kind": "curved"
+    }
+   ],
+   "clear": 4,
+   "support": "mono",
+   "confidence": "medium",
+   "sizeBasis": "listed",
+   "note": "Convex portrait, 288x1024 px, facing the expressway.",
+   "evidence": "https://oxbillboards.com/billboards/",
+   "date": "2026-12",
+   "from": [
+    4570,
+    -1405
+   ]
+  },
+  {
+   "id": "BP-MEDPLUS",
+   "refs": [
+    "B20"
+   ],
+   "lead": [
+    4668,
+    -1590
+   ],
+   "faces": [
+    {
+     "w": 12,
+     "h": 5,
+     "yaw": 0,
+     "kind": "led"
+    },
+    {
+     "w": 12,
+     "h": 5,
+     "yaw": 180,
+     "kind": "led"
+    }
+   ],
+   "clear": 5.5,
+   "support": "twin",
+   "confidence": "medium",
+   "sizeBasis": "listed",
+   "note": "Median garden 109x12 m opposite The Place, double face.",
+   "evidence": "https://alternativeadverts.com/billboards-in-lagos/led-billboard-in-admiralty-way-lekki-phase-1-by-medplus-lagos/",
+   "date": "2025-05",
+   "mode": "median",
+   "from": [
+    4640,
+    -1470
+   ]
+  },
+  {
+   "id": "BP-LINKBRIDGE",
+   "refs": [
+    "B21",
+    "B22"
+   ],
+   "lead": [
+    5120,
+    -2562
+   ],
+   "faces": [
+    {
+     "w": 20,
+     "h": 4,
+     "yaw": 0,
+     "kind": "led"
+    },
+    {
+     "w": 20,
+     "h": 4,
+     "yaw": 180,
+     "kind": "led"
+    }
+   ],
+   "clear": 6.4,
+   "support": "gantry",
+   "confidence": "medium",
+   "sizeBasis": "listed",
+   "note": "Two listings describe a 20x4 LED at the Lekki end of the bridge by Admiralty Roundabout; treated as one gantry.",
+   "evidence": "https://alternativeadverts.com/billboards-in-lagos/led-billboard-lekki-ikoyi-link-bridge-admiralty-roundabout-lagos/",
+   "date": "2026-05",
+   "mode": "gantry"
+  },
+  {
+   "id": "BP-JAKANDE",
+   "refs": [
+    "B23"
+   ],
+   "lead": [
+    10350,
+    -1445
+   ],
+   "faces": [
+    {
+     "w": 8.96,
+     "h": 11.52,
+     "yaw": 0,
+     "kind": "led"
+    },
+    {
+     "w": 8.96,
+     "h": 11.52,
+     "yaw": 180,
+     "kind": "led"
+    }
+   ],
+   "clear": 5,
+   "support": "twin",
+   "confidence": "medium",
+   "sizeBasis": "listed",
+   "note": "Fifth roundabout, now a signalled junction.",
+   "evidence": "https://oxbillboards.com/billboards/led-billboard-at-5th-roundabout-jakande-junction-lekki-epe-expressway-ftf-victoria-island",
+   "date": "2026-12",
+   "from": [
+    10150,
+    -1430
+   ]
+  },
+  {
+   "id": "BP-CIRCLE-SHOPRITE",
+   "refs": [
+    "B24"
+   ],
+   "lead": [
+    10500,
+    -1580
+   ],
+   "faces": [
+    {
+     "w": 10,
+     "h": 5,
+     "yaw": 0,
+     "kind": "led"
+    }
+   ],
+   "clear": 5.5,
+   "support": "twin",
+   "confidence": "low",
+   "sizeBasis": "estimated",
+   "note": "Mall and Shoprite positions mapped; no size or footing published for this screen.",
+   "evidence": "https://oxbillboards.com/billboards/digital-billboard-at-the-davinci-circle-mall-jakande-roundabout-lekki-lagos/",
+   "date": "2026-12",
+   "from": [
+    10330,
+    -1470
+   ],
+   "road": "Lekki-Epe Expressway"
+  },
+  {
+   "id": "BP-ETERNA",
+   "refs": [
+    "B25"
+   ],
+   "lead": [
+    10391,
+    -1530
+   ],
+   "faces": [
+    {
+     "w": 12,
+     "h": 3,
+     "yaw": 0,
+     "kind": "led"
+    }
+   ],
+   "clear": 6,
+   "support": "twin",
+   "confidence": "high",
+   "sizeBasis": "listed",
+   "note": "Published GPS 6.437238,3.507929, at the Eterna station beside Circle Mall.",
+   "evidence": "https://alternativeadverts.com/",
+   "date": "2026-12",
+   "from": [
+    10260,
+    -1440
+   ]
+  },
+  {
+   "id": "BP-CONSERVATION-TOLL",
+   "refs": [
+    "B26"
+   ],
+   "lead": [
+    13880,
+    -2400
+   ],
+   "faces": [
+    {
+     "w": 33,
+     "h": 6.4,
+     "yaw": 0,
+     "kind": "led"
+    },
+    {
+     "w": 33,
+     "h": 6.4,
+     "yaw": 180,
+     "kind": "led"
+    }
+   ],
+   "clear": 8.6,
+   "support": "canopy",
+   "confidence": "high",
+   "sizeBasis": "measured from footage (estimate)",
+   "note": "On the second plaza roof. Listings say 60x6.4 m; aerial footage shows about a third of the roof width, so 33 m is used.",
+   "evidence": "https://oxbillboards.com/billboards/led-billboard-at-second-toll-gate-conservation-plaza",
+   "date": "2024-12",
+   "mode": "fixed",
+   "yaw": -1.18
+  },
+  {
+   "id": "BP-ONIKAN",
+   "refs": [
+    "B27"
+   ],
+   "lead": [
+    -1068,
+    -2222
+   ],
+   "faces": [
+    {
+     "w": 16,
+     "h": 4,
+     "yaw": 0,
+     "kind": "led"
+    },
+    {
+     "w": 16,
+     "h": 4,
+     "yaw": 180,
+     "kind": "led"
+    }
+   ],
+   "clear": 6,
+   "support": "twin",
+   "confidence": "medium",
+   "sizeBasis": "estimated",
+   "note": "Faces traffic coming down from Third Mainland Bridge. Size not in the listing; the 16x4 LED on the same axis is used.",
+   "evidence": "https://www.motomedia-group.com/inventory.html",
+   "date": "2024-01",
+   "nearDeck": 1,
+   "from": [
+    -930,
+    -2270
+   ]
+  },
+  {
+   "id": "BP-CITYMALL",
+   "refs": [
+    "B28"
+   ],
+   "lead": [
+    -1345,
+    -2330
+   ],
+   "faces": [
+    {
+     "w": 6.3,
+     "h": 9.6,
+     "yaw": 0,
+     "kind": "led"
+    }
+   ],
+   "clear": 5.5,
+   "support": "mono",
+   "confidence": "medium",
+   "sizeBasis": "estimated from pixels",
+   "note": "Single-sided portrait, 630x960 px, on the mall frontage. Metres derived from pixels at 10 mm pitch.",
+   "evidence": "https://oxbillboards.com/billboards/premium-one-sided-led-billboard-along-lagos-city-mall-tbs-marina-lagos/",
+   "date": "2026-12",
+   "from": [
+    -1440,
+    -2440
+   ]
+  },
+  {
+   "id": "BP-CMS",
+   "refs": [
+    "B29"
+   ],
+   "lead": [
+    -2700,
+    -3052
+   ],
+   "faces": [
+    {
+     "w": 14.4,
+     "h": 6.3,
+     "yaw": 0,
+     "kind": "led"
+    }
+   ],
+   "clear": 6,
+   "support": "twin",
+   "confidence": "medium",
+   "sizeBasis": "estimated from pixels",
+   "note": "On its own columns across the junction from the Cathedral. 1440x630 px; metres derived at 10 mm pitch.",
+   "evidence": "https://www.directory.lasaa.lg.gov.ng/en/billboard-site/cms-marina",
+   "date": "2026-12",
+   "nearDeck": 1,
+   "from": [
+    -2600,
+    -2985
+   ]
+  },
+  {
+   "id": "BP-BROAD",
+   "refs": [
+    "B30"
+   ],
+   "lead": [
+    -2800,
+    -3405
+   ],
+   "faces": [
+    {
+     "w": 8,
+     "h": 5,
+     "yaw": 0,
+     "kind": "led"
+    }
+   ],
+   "clear": 6,
+   "support": "mono",
+   "confidence": "medium",
+   "sizeBasis": "listed",
+   "note": "Single face behind UBA House towards Apongbon. Listed GPS is rounded to 3 decimals.",
+   "evidence": "https://xpark360.com/",
+   "date": "2026-12",
+   "from": [
+    -2700,
+    -3335
+   ]
+  },
+  {
+   "id": "BP-SURA",
+   "refs": [
+    "B31"
+   ],
+   "lead": [
+    -862,
+    -3515
+   ],
+   "faces": [
+    {
+     "w": 7,
+     "h": 8.4,
+     "yaw": 0,
+     "kind": "led"
+    }
+   ],
+   "clear": 8,
+   "support": "mono",
+   "confidence": "medium",
+   "sizeBasis": "listed",
+   "note": "Portrait by Osborne Estate Gardens at the Sura interchange, facing traffic from Obalende. Separate from B04, which is on Osborne Road.",
+   "evidence": "https://oxbillboards.com/billboards/led-billboard-along-3rd-mainland-bridge-by-osborne-estate-gardens-ftf-obalende-sura-interchange-lagos/",
+   "date": "2026-12",
+   "nearDeck": 1,
+   "from": [
+    -640,
+    -3180
+   ]
+  }
+ ]
+}

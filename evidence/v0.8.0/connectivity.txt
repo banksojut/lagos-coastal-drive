@@ -1,0 +1,37 @@
+{
+ "Lagos Island": {
+  "km": 81,
+  "reachable": 100,
+  "missing": []
+ },
+ "Lekki-Epe Expressway to Chevron": {
+  "km": 26.3,
+  "reachable": 100,
+  "missing": []
+ },
+ "Lekki Phase 1": {
+  "km": 96.5,
+  "reachable": 100,
+  "missing": []
+ },
+ "Ikoyi": {
+  "km": 138.6,
+  "reachable": 99.6,
+  "missing": [
+   "unnamed r 404 m",
+   "Chibo Ofodile Close 70 m",
+   "Karimu Giwa Street 51 m"
+  ]
+ },
+ "Victoria Island": {
+  "km": 80.3,
+  "reachable": 99.9,
+  "missing": [
+   "unnamed r 55 m"
+  ]
+ },
+ "roundabouts": {
+  "edges": 137,
+  "joined": 134
+ }
+} []

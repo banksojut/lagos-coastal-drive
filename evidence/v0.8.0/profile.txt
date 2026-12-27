@@ -1,0 +1,16 @@
+300 calls 377 tris 228136 inst 2935 ms 118
+974 calls 448 tris 340578 inst 7182 ms 105
+1500 calls 478 tris 362235 inst 11125 ms 107
+2280 calls 436 tris 317001 inst 10753 ms 116
+2600 calls 407 tris 300547 inst 10616 ms 123
+3100 calls 403 tris 257882 inst 7206 ms 119
+3800 calls 442 tris 230740 inst 3596 ms 92
+4230 calls 429 tris 220204 inst 3180 ms 102
+300 calls 374 tris 235112 inst 3303 ms 116
+974 calls 443 tris 344964 inst 7542 ms 107
+1500 calls 476 tris 371139 inst 11501 ms 108
+2280 calls 432 tris 318937 inst 11091 ms 119
+2600 calls 407 tris 306458 inst 10991 ms 126
+3100 calls 401 tris 260199 inst 7553 ms 120
+3800 calls 451 tris 235542 inst 4544 ms 94
+4230 calls 434 tris 216662 inst 4094 ms 96

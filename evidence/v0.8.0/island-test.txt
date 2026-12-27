@@ -1,0 +1,11 @@
+drives [{"route":21,"done":true,"frames":14993,"offSurface":0,"highest_m":6.5,"longestStandstill_s":15},{"route":22,"done":true,"frames":16537,"offSurface":0,"highest_m":6.5,"longestStandstill_s":16},{"route":23,"done":true,"frames":14344,"offSurface":0,"highest_m":6.5,"longestStandstill_s":2}]
+tolls [{"id":"T01","lanes":22,"open":20,"closed":2,"mismatched":[],"leakyIslands":0,"headroom_m":5.62},{"id":"T02","lanes":8,"open":6,"closed":2,"mismatched":[],"leakyIslands":0,"headroom_m":4.82},{"id":"T03","lanes":20,"open":18,"closed":2,"mismatched":[],"leakyIslands":0,"headroom_m":5.42}]
+flow {"id":"T01","pass":"default","through":251,"lanesUsed":"1 2 3 4 5 6 7 8 9 10 11 12 14 15 16 17 20","framesInBooths":19005,"touchingIslands":0,"inClosedLanes":0,"slow":"100%"}
+flow {"id":"T01","pass":"lanes shut: 13,14,15,6","through":264,"lanesUsed":"1 2 3 4 5 7 8 9 10 11 12 16 17 18 19 20","framesInBooths":20140,"touchingIslands":0,"inClosedLanes":0,"slow":"100%"}
+flow {"id":"T02","pass":"default","through":99,"lanesUsed":"1 2 3 4 5 6","framesInBooths":7057,"touchingIslands":0,"inClosedLanes":0,"slow":"100%"}
+flow {"id":"T02","pass":"lanes shut: 5,2","through":107,"lanesUsed":"1 3 4 6","framesInBooths":7554,"touchingIslands":0,"inClosedLanes":0,"slow":"100%"}
+flow {"id":"T03","pass":"default","through":130,"lanesUsed":"2 3 4 5 6 7 8 9 11 13 15 16 17 18","framesInBooths":9772,"touchingIslands":0,"inClosedLanes":0,"slow":"100%"}
+flow {"id":"T03","pass":"lanes shut: 14,15,5","through":148,"lanesUsed":"1 3 4 6 7 8 9 10 11 12 13 16 17 18","framesInBooths":11098,"touchingIslands":0,"inClosedLanes":0,"slow":"100%"}
+rail {"clearance_m":99,"log":["run@0s","gone@6s","run@81s","dwell@289s","run@315s"]}
+discover {"offByDefault":true,"seen":"L17 L16 L23 L25 L35 L13 L34 L11 L12 L20 L14 L23 L24 L27 L26 L30 L31 L28 L32","repeats":1,"none":[],"bad":[],"opensOnPause":true,"text":"Obalende Road and Keffi StreetObalendeThe two streets feed Obalende from Ikoyi and Awolowo","hidden":true}
+Island checks passed; no network requests

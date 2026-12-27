@@ -1,0 +1,103 @@
+[
+ {
+  "id": "T01",
+  "name": "Admiralty Circle Toll Plaza",
+  "x": 3672.5,
+  "z": -1386,
+  "yaw": -1.32,
+  "lanes": 22,
+  "pitch": 4.7,
+  "height": 6.4,
+  "depth": 16,
+  "form": "flat",
+  "apron": [
+   34,
+   210
+  ],
+  "ground": true,
+  "closed": [
+   0,
+   21
+  ],
+  "src": {
+   "p": [
+    11.8,
+    21.3,
+    24.7,
+    28.1,
+    38.5
+   ],
+   "n": [
+    5.1,
+    18.1,
+    21.5,
+    24.9,
+    36.4
+   ]
+  }
+ },
+ {
+  "id": "T02",
+  "name": "Lekki-Ikoyi Link Bridge Toll Plaza",
+  "x": 5038.5,
+  "z": -2768,
+  "yaw": 0.9325,
+  "lanes": 8,
+  "pitch": 4.2,
+  "height": 5.6,
+  "depth": 16,
+  "form": "wings",
+  "apron": [
+   22,
+   70
+  ],
+  "ground": false,
+  "closed": [
+   0,
+   7
+  ],
+  "src": {
+   "p": [
+    3.35,
+    6.65
+   ],
+   "n": [
+    3.35,
+    6.65
+   ]
+  }
+ },
+ {
+  "id": "T03",
+  "name": "Conservation Toll Plaza",
+  "x": 13888.5,
+  "z": -2399,
+  "yaw": -1.18,
+  "lanes": 20,
+  "pitch": 4.7,
+  "height": 6.2,
+  "depth": 13,
+  "form": "box",
+  "apron": [
+   30,
+   230
+  ],
+  "ground": true,
+  "closed": [
+   0,
+   19
+  ],
+  "src": {
+   "p": [
+    18.3,
+    21.7,
+    25.1
+   ],
+   "n": [
+    18.7,
+    22.1,
+    25.5
+   ]
+  }
+ }
+]

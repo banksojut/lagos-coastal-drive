@@ -1,0 +1,5 @@
+street crossings under decks 62 below 4.7 m 2
+0.0  L emb Idumagbo Avenue s -2182 -4008
+0.3  L emb Awolowo Road s -1020 -2255
+max 12.1
+steepest [(0.182, 'Ring Road', (-620.0, -3266.0)), (0.157, 'Obalende Road', (-692.0700218818381, -2869.63238512035)), (0.149, 'Obalende Road', (-667.5276357995315, -2891.678734989277)), (0.099, 'Carter Bridge', (-3026.5, -4360.0)), (0.099, 'Carter Bridge', (-3141.5, -4636.0)), (0.098, 'Third Mainland Bridge', (-2631.1649484536083, -5560.0))]

@@ -1,0 +1,9 @@
+phone tolls [{"id":"T01","open":[[16,7.1],[-108.6,7.1],true],"closed":[[16,49.3],[1.6,49.4],false],"island":[[16,9.4],[7,9.2],false]},{"id":"T02","open":[[16,6.3],[-108.6,6.3],true],"closed":[[16,14.7],[1.6,14.7],false],"island":[[16,8.4],[6.5,8.4],false]},{"id":"T03","open":[[16,7],[-105.6,10.1],true],"closed":[[16,44.7],[1.6,44.7],false],"island":[[16,9.4],[7,9.2],false]}]
+ drive 0 > 11.3 > 0
+ pause {"held":true,"screensMoveAgain":true}
+ routes {"n":24,"bad":[],"reset":true}
+desktop tolls [{"id":"T01","open":[[16,7.1],[-108.6,7.1],true],"closed":[[16,49.3],[1.6,49.4],false],"island":[[16,9.4],[7,9.2],false]},{"id":"T02","open":[[16,6.3],[-108.6,6.3],true],"closed":[[16,14.7],[1.6,14.7],false],"island":[[16,8.4],[6.5,8.4],false]},{"id":"T03","open":[[16,7],[-105.6,10.1],true],"closed":[[16,44.7],[1.6,44.7],false],"island":[[16,9.4],[7,9.2],false]}]
+ drive 0 > 11.3 > 0
+ pause {"held":true,"screensMoveAgain":true}
+ routes {"n":24,"bad":[],"reset":true}
+Controls checks passed

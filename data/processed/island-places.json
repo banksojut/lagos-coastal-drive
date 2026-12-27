@@ -1,0 +1,1847 @@
+[
+ {
+  "name": "Tantalizers",
+  "area": "Lekki Phase 1",
+  "cat": "Food & drink",
+  "x": 6271,
+  "z": -2744,
+  "source": "https://www.openstreetmap.org/node/1523336782",
+  "detail": "fast food"
+ },
+ {
+  "name": "GT Bank",
+  "area": "Ikoyi",
+  "cat": "Banks & ATMs",
+  "x": 1980,
+  "z": -3306,
+  "source": "https://www.openstreetmap.org/node/2331500887",
+  "detail": "atm"
+ },
+ {
+  "name": "Bogobiri House Hotel and Restaurant",
+  "area": "Ikoyi",
+  "cat": "Hotels",
+  "x": 1132,
+  "z": -2215,
+  "source": "https://www.openstreetmap.org/node/3476309985",
+  "detail": "restaurant"
+ },
+ {
+  "name": "A Whitespace",
+  "area": "Ikoyi",
+  "cat": "Shopping",
+  "x": 548,
+  "z": -2024,
+  "source": "https://www.openstreetmap.org/node/3679264378",
+  "detail": "Raymond Njoku Street · art"
+ },
+ {
+  "name": "African Artists' Foundation",
+  "area": "Ikoyi",
+  "cat": "Arts & leisure",
+  "x": 595,
+  "z": -2031,
+  "source": "https://www.openstreetmap.org/node/3679274650",
+  "detail": "3 Isiola Oyekan close · arts centre"
+ },
+ {
+  "name": "The place",
+  "area": "Lekki Phase 1",
+  "cat": "Food & drink",
+  "x": 4611,
+  "z": -1552,
+  "source": "https://www.openstreetmap.org/node/4193719013",
+  "detail": "Admiralty Way · restaurant"
+ },
+ {
+  "name": "First bank Nigeria Plc",
+  "area": "Lekki Phase 1",
+  "cat": "Banks & ATMs",
+  "x": 5109,
+  "z": -2515,
+  "source": "https://www.openstreetmap.org/node/4193728426",
+  "detail": "Admiralty Way · bank"
+ },
+ {
+  "name": "Forte oil",
+  "area": "Lekki Phase 1",
+  "cat": "Fuel",
+  "x": 6260,
+  "z": -2723,
+  "source": "https://www.openstreetmap.org/node/4193738457",
+  "detail": "fuel"
+ },
+ {
+  "name": "Bain & Company",
+  "area": "Ikoyi",
+  "cat": "Offices",
+  "x": 2117,
+  "z": -3336,
+  "source": "https://www.openstreetmap.org/node/4498889050",
+  "detail": "Glover Road · company"
+ },
+ {
+  "name": "Restaurant La Provence",
+  "area": "Ikoyi",
+  "cat": "Food & drink",
+  "x": 1671,
+  "z": -3506,
+  "source": "https://www.openstreetmap.org/node/4611739491",
+  "detail": "Glover Road · restaurant"
+ },
+ {
+  "name": "Flaky's Kitchen",
+  "area": "Ikoyi",
+  "cat": "Food & drink",
+  "x": 1850,
+  "z": -2794,
+  "source": "https://www.openstreetmap.org/node/4612227790",
+  "detail": "restaurant"
+ },
+ {
+  "name": "Theolandbrian Beauty Place",
+  "area": "Ikoyi",
+  "cat": "Shopping",
+  "x": 1844,
+  "z": -2786,
+  "source": "https://www.openstreetmap.org/node/4612317990",
+  "detail": "beauty"
+ },
+ {
+  "name": "Liquidhof",
+  "area": "Ikoyi",
+  "cat": "Food & drink",
+  "x": 1829,
+  "z": -2751,
+  "source": "https://www.openstreetmap.org/node/4612319092",
+  "detail": "bar"
+ },
+ {
+  "name": "Chemart Pharmacy",
+  "area": "Ikoyi",
+  "cat": "Health",
+  "x": 1856,
+  "z": -2802,
+  "source": "https://www.openstreetmap.org/node/4612339989",
+  "detail": "pharmacy"
+ },
+ {
+  "name": "Samantha's / Kali Burger Bar / Village Grill",
+  "area": "Ikoyi",
+  "cat": "Food & drink",
+  "x": 1836,
+  "z": -2760,
+  "source": "https://www.openstreetmap.org/node/4612340489",
+  "detail": "restaurant"
+ },
+ {
+  "name": "Victoria's Touch Spa",
+  "area": "Ikoyi",
+  "cat": "Shopping",
+  "x": 1815,
+  "z": -2733,
+  "source": "https://www.openstreetmap.org/node/4612445290",
+  "detail": "cosmetics"
+ },
+ {
+  "name": "Gilgal Dental Clinics",
+  "area": "Ikoyi",
+  "cat": "Health",
+  "x": 1822,
+  "z": -2742,
+  "source": "https://www.openstreetmap.org/node/4612445990",
+  "detail": "clinic"
+ },
+ {
+  "name": "Mrs. Makers Bakery",
+  "area": "Ikoyi",
+  "cat": "Food & drink",
+  "x": 1860,
+  "z": -2809,
+  "source": "https://www.openstreetmap.org/node/4612445992",
+  "detail": "Olawale Daudu Road · bakery"
+ },
+ {
+  "name": "La Boudoir",
+  "area": "Ikoyi",
+  "cat": "Shopping",
+  "x": 1838,
+  "z": -2778,
+  "source": "https://www.openstreetmap.org/node/4612446190",
+  "detail": "clothes"
+ },
+ {
+  "name": "Juice Lounge",
+  "area": "Ikoyi",
+  "cat": "Food & drink",
+  "x": 1809,
+  "z": -2724,
+  "source": "https://www.openstreetmap.org/node/4612446489",
+  "detail": "restaurant"
+ },
+ {
+  "name": "Sultans Pizza & Fast Food",
+  "area": "Ikoyi",
+  "cat": "Food & drink",
+  "x": 414,
+  "z": -2410,
+  "source": "https://www.openstreetmap.org/node/4729314593",
+  "detail": "Ribadu Road · restaurant"
+ },
+ {
+  "name": "Banana Island Patisserie",
+  "area": "Ikoyi",
+  "cat": "Food & drink",
+  "x": 4322,
+  "z": -4704,
+  "source": "https://www.openstreetmap.org/node/4750411024",
+  "detail": "restaurant"
+ },
+ {
+  "name": "Google",
+  "area": "Ikoyi",
+  "cat": "Offices",
+  "x": 1682,
+  "z": -3104,
+  "source": "https://www.openstreetmap.org/node/4750411067",
+  "detail": "company"
+ },
+ {
+  "name": "Golden Gate Casino",
+  "area": "Ikoyi",
+  "cat": "Landmarks",
+  "x": 1836,
+  "z": -3440,
+  "source": "https://www.openstreetmap.org/node/4929269312",
+  "detail": "casino"
+ },
+ {
+  "name": "Glover Court Suya",
+  "area": "Ikoyi",
+  "cat": "Food & drink",
+  "x": 2377,
+  "z": -3176,
+  "source": "https://www.openstreetmap.org/node/4946299659",
+  "detail": "restaurant"
+ },
+ {
+  "name": "Trade Office of Japan in Lagos",
+  "area": "Ikoyi",
+  "cat": "Offices",
+  "x": 1690,
+  "z": -4294,
+  "source": "https://www.openstreetmap.org/node/5165958328",
+  "detail": "Osborne Road · diplomatic"
+ },
+ {
+  "name": "Da Vinci Bar & Restaurant",
+  "area": "Ikoyi",
+  "cat": "Food & drink",
+  "x": 2494,
+  "z": -3491,
+  "source": "https://www.openstreetmap.org/node/5218637318",
+  "detail": "restaurant"
+ },
+ {
+  "name": "The Grill Room",
+  "area": "Ikoyi",
+  "cat": "Food & drink",
+  "x": 3484,
+  "z": -3340,
+  "source": "https://www.openstreetmap.org/node/5218637319",
+  "detail": "restaurant"
+ },
+ {
+  "name": "Saraya Deli",
+  "area": "Ikoyi",
+  "cat": "Food & drink",
+  "x": 3515,
+  "z": -3340,
+  "source": "https://www.openstreetmap.org/node/5218637320",
+  "detail": "restaurant"
+ },
+ {
+  "name": "The Jazzhole",
+  "area": "Ikoyi",
+  "cat": "Shopping",
+  "x": 867,
+  "z": -2177,
+  "source": "https://www.openstreetmap.org/node/5371377086",
+  "detail": "music"
+ },
+ {
+  "name": "Moneytrust Microfinance",
+  "area": "Lekki Phase 1",
+  "cat": "Banks & ATMs",
+  "x": 4667,
+  "z": -1603,
+  "source": "https://www.openstreetmap.org/node/5371377213",
+  "detail": "bank"
+ },
+ {
+  "name": "The Grill Room Bar",
+  "area": "Ikoyi",
+  "cat": "Food & drink",
+  "x": 3491,
+  "z": -3344,
+  "source": "https://www.openstreetmap.org/node/5381826554",
+  "detail": "bar"
+ },
+ {
+  "name": "Sshhh lingerie",
+  "area": "Lekki Phase 1",
+  "cat": "Shopping",
+  "x": 6938,
+  "z": -2722,
+  "source": "https://www.openstreetmap.org/node/5439822921",
+  "detail": "clothes"
+ },
+ {
+  "name": "Trouvai Lingerie",
+  "area": "Lekki Phase 1",
+  "cat": "Shopping",
+  "x": 6830,
+  "z": -2729,
+  "source": "https://www.openstreetmap.org/node/5439823021",
+  "detail": "clothes"
+ },
+ {
+  "name": "Hans & Rene",
+  "area": "Lekki Phase 1",
+  "cat": "Food & drink",
+  "x": 6336,
+  "z": -1773,
+  "source": "https://www.openstreetmap.org/node/5485527530",
+  "detail": "ice cream"
+ },
+ {
+  "name": "The Harvest Lagos",
+  "area": "Lekki Phase 1",
+  "cat": "Food & drink",
+  "x": 7330,
+  "z": -2740,
+  "source": "https://www.openstreetmap.org/node/5649292359",
+  "detail": "Admiralty Way · restaurant"
+ },
+ {
+  "name": "MTN Nigeria Head Office",
+  "area": "Ikoyi",
+  "cat": "Utilities",
+  "x": 1395,
+  "z": -2246,
+  "source": "https://www.openstreetmap.org/node/5649641217",
+  "detail": ""
+ },
+ {
+  "name": "Forte Oil",
+  "area": "Ikoyi",
+  "cat": "Fuel",
+  "x": 647,
+  "z": -3210,
+  "source": "https://www.openstreetmap.org/node/5652608478",
+  "detail": "fuel"
+ },
+ {
+  "name": "Honorary Consulate of Australia in Lagos",
+  "area": "Ikoyi",
+  "cat": "Offices",
+  "x": 1421,
+  "z": -2431,
+  "source": "https://www.openstreetmap.org/node/5700588894",
+  "detail": "diplomatic"
+ },
+ {
+  "name": "Dangote Corporate Head Office",
+  "area": "Ikoyi",
+  "cat": "Offices",
+  "x": 1460,
+  "z": -2408,
+  "source": "https://www.openstreetmap.org/node/5700588895",
+  "detail": ""
+ },
+ {
+  "name": "Peppercorn Avenue",
+  "area": "Lekki Phase 1",
+  "cat": "Food & drink",
+  "x": 4715,
+  "z": -1355,
+  "source": "https://www.openstreetmap.org/node/5777682234",
+  "detail": "restaurant"
+ },
+ {
+  "name": "Cold Stone Creamery",
+  "area": "Ikoyi",
+  "cat": "Food & drink",
+  "x": 1146,
+  "z": -2305,
+  "source": "https://www.openstreetmap.org/node/6173422189",
+  "detail": "ice cream"
+ },
+ {
+  "name": "Domino's",
+  "area": "Ikoyi",
+  "cat": "Food & drink",
+  "x": 1128,
+  "z": -2294,
+  "source": "https://www.openstreetmap.org/node/6173422190",
+  "detail": "Awolowo Road · fast food"
+ },
+ {
+  "name": "Pinkberry",
+  "area": "Ikoyi",
+  "cat": "Food & drink",
+  "x": 1118,
+  "z": -2295,
+  "source": "https://www.openstreetmap.org/node/6173422191",
+  "detail": "ice cream"
+ },
+ {
+  "name": "Pizza Hut",
+  "area": "Ikoyi",
+  "cat": "Food & drink",
+  "x": 794,
+  "z": -2119,
+  "source": "https://www.openstreetmap.org/node/6173422204",
+  "detail": "restaurant"
+ },
+ {
+  "name": "Telecommunication Partners of MTN",
+  "area": "Ikoyi",
+  "cat": "Utilities",
+  "x": 159,
+  "z": -2266,
+  "source": "https://www.openstreetmap.org/node/6493189102",
+  "detail": "Keffi Street · telecommunication"
+ },
+ {
+  "name": "McKinsey & Company",
+  "area": "Ikoyi",
+  "cat": "Offices",
+  "x": 742,
+  "z": -3198,
+  "source": "https://www.openstreetmap.org/node/6535041603",
+  "detail": "Murtala Muhammed Drive · consulting"
+ },
+ {
+  "name": "doculand",
+  "area": "Ikoyi",
+  "cat": "Shopping",
+  "x": 685,
+  "z": -2081,
+  "source": "https://www.openstreetmap.org/node/6709898686",
+  "detail": "copyshop"
+ },
+ {
+  "name": "Impact Hub Lagos",
+  "area": "Ikoyi",
+  "cat": "Landmarks",
+  "x": 3434,
+  "z": -2966,
+  "source": "https://www.openstreetmap.org/node/6709931986",
+  "detail": "Milverton Road · coworking space"
+ },
+ {
+  "name": "The Bunker",
+  "area": "Lekki Phase 1",
+  "cat": "Offices",
+  "x": 6301,
+  "z": -2830,
+  "source": "https://www.openstreetmap.org/node/6727565385",
+  "detail": "coworking"
+ },
+ {
+  "name": "Alliance Française",
+  "area": "Ikoyi",
+  "cat": "Landmarks",
+  "x": 2040,
+  "z": -4061,
+  "source": "https://www.openstreetmap.org/node/6915373236",
+  "detail": "community centre"
+ },
+ {
+  "name": "Zenith Bank",
+  "area": "Ikoyi",
+  "cat": "Banks & ATMs",
+  "x": 1687,
+  "z": -2238,
+  "source": "https://www.openstreetmap.org/node/6916758460",
+  "detail": "bank"
+ },
+ {
+  "name": "Ecobank",
+  "area": "Ikoyi",
+  "cat": "Banks & ATMs",
+  "x": 1706,
+  "z": -2243,
+  "source": "https://www.openstreetmap.org/node/6916758478",
+  "detail": "bank"
+ },
+ {
+  "name": "Stories Lagos",
+  "area": "Lekki Phase 1",
+  "cat": "Food & drink",
+  "x": 5143,
+  "z": -1880,
+  "source": "https://www.openstreetmap.org/node/7116862051",
+  "detail": "Da-Silva Street · restaurant"
+ },
+ {
+  "name": "BBC Lagos Office",
+  "area": "Ikoyi",
+  "cat": "Offices",
+  "x": 1831,
+  "z": -3586,
+  "source": "https://www.openstreetmap.org/node/7413095690",
+  "detail": "newspaper"
+ },
+ {
+  "name": "Reneé Supermarket",
+  "area": "Ikoyi",
+  "cat": "Shopping",
+  "x": 2640,
+  "z": -3513,
+  "source": "https://www.openstreetmap.org/node/7424583546",
+  "detail": "supermarket"
+ },
+ {
+  "name": "Electromart Lekki",
+  "area": "Lekki Phase 1",
+  "cat": "Shopping",
+  "x": 6131,
+  "z": -2678,
+  "source": "https://www.openstreetmap.org/node/7424609861",
+  "detail": "electronics"
+ },
+ {
+  "name": "Lagos Tea House",
+  "area": "Lekki Phase 1",
+  "cat": "Food & drink",
+  "x": 6116,
+  "z": -2675,
+  "source": "https://www.openstreetmap.org/node/7424609862",
+  "detail": "cafe"
+ },
+ {
+  "name": "Emirastouch Salon And Studio",
+  "area": "Lekki Phase 1",
+  "cat": "Shopping",
+  "x": 6603,
+  "z": -2667,
+  "source": "https://www.openstreetmap.org/node/7887759749",
+  "detail": "hairdresser"
+ },
+ {
+  "name": "Danfo",
+  "area": "Ikoyi",
+  "cat": "Food & drink",
+  "x": 3506,
+  "z": -3659,
+  "source": "https://www.openstreetmap.org/node/8554836918",
+  "detail": "Alexander Avenue · bar"
+ },
+ {
+  "name": "BPS",
+  "area": "Ikoyi",
+  "cat": "Health",
+  "x": 3470,
+  "z": -3628,
+  "source": "https://www.openstreetmap.org/node/8554836919",
+  "detail": "pharmacy"
+ },
+ {
+  "name": "Hartley's",
+  "area": "Ikoyi",
+  "cat": "Shopping",
+  "x": 3485,
+  "z": -3661,
+  "source": "https://www.openstreetmap.org/node/8554838219",
+  "detail": "supermarket"
+ },
+ {
+  "name": "Circa NonPareil",
+  "area": "Lekki Phase 1",
+  "cat": "Food & drink",
+  "x": 5568,
+  "z": -2660,
+  "source": "https://www.openstreetmap.org/node/8920097433",
+  "detail": "Admiralty Way · restaurant"
+ },
+ {
+  "name": "Eric Kayser Ikoyi",
+  "area": "Ikoyi",
+  "cat": "Food & drink",
+  "x": 2011,
+  "z": -4070,
+  "source": "https://www.openstreetmap.org/node/9637998805",
+  "detail": "Eric Kayser · bakery"
+ },
+ {
+  "name": "Amala Sky Lagos",
+  "area": "Lekki Phase 1",
+  "cat": "Food & drink",
+  "x": 4847,
+  "z": -2469,
+  "source": "https://www.openstreetmap.org/node/9685011127",
+  "detail": "Admiralty Way · restaurant"
+ },
+ {
+  "name": "Economic and financial crimes commission",
+  "area": "Ikoyi",
+  "cat": "Offices",
+  "x": -311,
+  "z": -2187,
+  "source": "https://www.openstreetmap.org/node/10131861129",
+  "detail": "Awolowo Road · government"
+ },
+ {
+  "name": "RegalFlowers",
+  "area": "Ikoyi",
+  "cat": "Shopping",
+  "x": 27,
+  "z": -3753,
+  "source": "https://www.openstreetmap.org/node/10166465152",
+  "detail": "Lafiaji Street · florist"
+ },
+ {
+  "name": "SILK LAGOS",
+  "area": "Ikoyi",
+  "cat": "Food & drink",
+  "x": 1101,
+  "z": -2302,
+  "source": "https://www.openstreetmap.org/node/11287504106",
+  "detail": "Awolowo Road · bar"
+ },
+ {
+  "name": "BeautybyAD",
+  "area": "Lekki Phase 1",
+  "cat": "Shopping",
+  "x": 7400,
+  "z": -1350,
+  "source": "https://www.openstreetmap.org/node/11384633104",
+  "detail": "Oladimeji Alo Street · beauty"
+ },
+ {
+  "name": "HighFashionByJol",
+  "area": "Lekki Phase 1",
+  "cat": "Shopping",
+  "x": 6338,
+  "z": -2458,
+  "source": "https://www.openstreetmap.org/node/11787180458",
+  "detail": "Aaron’s Mall, Lekki Phase 1, Olubunmi Owa Street, Admiralty Way · HIGHFASHION · clothes"
+ },
+ {
+  "name": "SAINT LUXURY",
+  "area": "Lekki Phase 1",
+  "cat": "Shopping",
+  "x": 7010,
+  "z": -2104,
+  "source": "https://www.openstreetmap.org/node/11961097798",
+  "detail": "Emma Abimbola Cole Street · clothes"
+ },
+ {
+  "name": "Sun Heaven Hotel Ikoyi",
+  "area": "Ikoyi",
+  "cat": "Hotels",
+  "x": 3494,
+  "z": -3805,
+  "source": "https://www.openstreetmap.org/node/11993373489",
+  "detail": "Onikoyi Lane · Sun Heaven Hotels & Resort · hotel"
+ },
+ {
+  "name": "315 Travel and tours limited",
+  "area": "Lekki Phase 1",
+  "cat": "Shopping",
+  "x": 5858,
+  "z": -2012,
+  "source": "https://www.openstreetmap.org/node/11998537311",
+  "detail": "Olarenwaju Ninalowo Crescent · travel agency"
+ },
+ {
+  "name": "ONPOINT CLOTHING",
+  "area": "Lekki Phase 1",
+  "cat": "Shopping",
+  "x": 5765,
+  "z": -1824,
+  "source": "https://www.openstreetmap.org/node/12003373139",
+  "detail": "BEN OKAGBUE STREET OFF ADEBAYO DOHERTY  LEKKI PHASE 1 · clothes"
+ },
+ {
+  "name": "House One Lekki",
+  "area": "Lekki Phase 1",
+  "cat": "Hotels",
+  "x": 6825,
+  "z": -2049,
+  "source": "https://www.openstreetmap.org/node/12038032490",
+  "detail": "Collins Uchidiuno St · guest house"
+ },
+ {
+  "name": "ZTTWSHOP",
+  "area": "Lekki Phase 1",
+  "cat": "Shopping",
+  "x": 6257,
+  "z": -3222,
+  "source": "https://www.openstreetmap.org/node/12071626739",
+  "detail": "Olawale Cole Ontiri Avenue · clothes"
+ },
+ {
+  "name": "JD BATHROOM & ACCESSORIES",
+  "area": "Lekki Phase 1",
+  "cat": "Shopping",
+  "x": 6755,
+  "z": -2265,
+  "source": "https://www.openstreetmap.org/node/12138718152",
+  "detail": "Babatope Bejide Crescent · bathroom furnishing"
+ },
+ {
+  "name": "Olive Spa",
+  "area": "Lekki Phase 1",
+  "cat": "Shopping",
+  "x": 6287,
+  "z": -3092,
+  "source": "https://www.openstreetmap.org/node/12198546248",
+  "detail": "Shakiru Anjorin Street · beauty"
+ },
+ {
+  "name": "VICTORIOUS YUTE",
+  "area": "Lekki Phase 1",
+  "cat": "Shopping",
+  "x": 6623,
+  "z": -2156,
+  "source": "https://www.openstreetmap.org/node/13039060070",
+  "detail": "Emma Abimbola Cole Street · clothes"
+ },
+ {
+  "name": "Kachi’s kitchen",
+  "area": "Lekki Phase 1",
+  "cat": "Food & drink",
+  "x": 6525,
+  "z": -2151,
+  "source": "https://www.openstreetmap.org/node/13039092014",
+  "detail": "Babatope Bejide Crescent · restaurant"
+ },
+ {
+  "name": "Sonmade luxury ( Stitches )",
+  "area": "Lekki Phase 1",
+  "cat": "Shopping",
+  "x": 6258,
+  "z": -2140,
+  "source": "https://www.openstreetmap.org/node/13151005894",
+  "detail": "Fola Osibo Street · clothes"
+ },
+ {
+  "name": "Spaland",
+  "area": "Lekki Phase 1",
+  "cat": "Shopping",
+  "x": 6757,
+  "z": -2095,
+  "source": "https://www.openstreetmap.org/node/13353371939",
+  "detail": "Hakeem Dickson Road · beauty"
+ },
+ {
+  "name": "Purple Jasmine cafe",
+  "area": "Ikoyi",
+  "cat": "Food & drink",
+  "x": 775,
+  "z": -2153,
+  "source": "https://www.openstreetmap.org/node/13421752852",
+  "detail": "Awolowo Road · cafe"
+ },
+ {
+  "name": "GreyBoulders",
+  "area": "Lekki Phase 1",
+  "cat": "Offices",
+  "x": 6931,
+  "z": -2925,
+  "source": "https://www.openstreetmap.org/node/13674737174",
+  "detail": "Dapo Solanke Close · company"
+ },
+ {
+  "name": "osborne ferry terminal (ikoyi)",
+  "area": "Ikoyi",
+  "cat": "Transport",
+  "x": 382,
+  "z": -4508,
+  "source": "https://www.openstreetmap.org/node/13749439584",
+  "detail": "ferry terminal"
+ },
+ {
+  "name": "boat club (ikoyi)",
+  "area": "Ikoyi",
+  "cat": "Transport",
+  "x": -503,
+  "z": -2157,
+  "source": "https://www.openstreetmap.org/node/13749481245",
+  "detail": "ferry terminal"
+ },
+ {
+  "name": "Five Cowries/Falomo (VI)",
+  "area": "Ikoyi",
+  "cat": "Transport",
+  "x": 1458,
+  "z": -2067,
+  "source": "https://www.openstreetmap.org/node/13774168421",
+  "detail": "ferry terminal"
+ },
+ {
+  "name": "Bolien Mall",
+  "area": "Lekki Phase 1",
+  "cat": "Shopping",
+  "x": 7434,
+  "z": -2202,
+  "source": "https://www.openstreetmap.org/node/13810944263",
+  "detail": "Ayinde Akinmade Street · mall"
+ },
+ {
+  "name": "Hendrison Stays",
+  "area": "Lekki Phase 1",
+  "cat": "Landmarks",
+  "x": 4513,
+  "z": -1704,
+  "source": "https://www.openstreetmap.org/node/14076619991",
+  "detail": "Layi Yusuf Crescent · apartment"
+ },
+ {
+  "name": "Saint Gregory's College",
+  "area": "Ikoyi",
+  "cat": "Education",
+  "x": -246,
+  "z": -2612,
+  "source": "https://www.openstreetmap.org/way/129725828",
+  "detail": "college"
+ },
+ {
+  "name": "Zenith Bank",
+  "area": "Ikoyi",
+  "cat": "Banks & ATMs",
+  "x": 966,
+  "z": -2236,
+  "source": "https://www.openstreetmap.org/way/363789616",
+  "detail": "Awolowo Road · bank"
+ },
+ {
+  "name": "Omenka Art Gallery and Garden Cafe",
+  "area": "Ikoyi",
+  "cat": "Shopping",
+  "x": 2245,
+  "z": -4469,
+  "source": "https://www.openstreetmap.org/way/363806891",
+  "detail": "Modupe Alakija Cres · art"
+ },
+ {
+  "name": "Lagos Preparatory School",
+  "area": "Ikoyi",
+  "cat": "Education",
+  "x": 2532,
+  "z": -3279,
+  "source": "https://www.openstreetmap.org/way/504468148",
+  "detail": "Glover Road · school"
+ },
+ {
+  "name": "Filmhouse IMAX Lekki",
+  "area": "Lekki Phase 1",
+  "cat": "Arts & leisure",
+  "x": 6349,
+  "z": -1751,
+  "source": "https://www.openstreetmap.org/way/504468149",
+  "detail": "The Rock Drive · cinema"
+ },
+ {
+  "name": "Ecobank",
+  "area": "Ikoyi",
+  "cat": "Banks & ATMs",
+  "x": 1917,
+  "z": -3406,
+  "source": "https://www.openstreetmap.org/way/524285979",
+  "detail": "bank"
+ },
+ {
+  "name": "ntel",
+  "area": "Ikoyi",
+  "cat": "Utilities",
+  "x": 1635,
+  "z": -2702,
+  "source": "https://www.openstreetmap.org/way/529247707",
+  "detail": "mobile phone"
+ },
+ {
+  "name": "LASWA",
+  "area": "Ikoyi",
+  "cat": "Offices",
+  "x": 1454,
+  "z": -2082,
+  "source": "https://www.openstreetmap.org/way/533818615",
+  "detail": "government"
+ },
+ {
+  "name": "Casa Lydia Restaurant",
+  "area": "Ikoyi",
+  "cat": "Food & drink",
+  "x": 1688,
+  "z": -3515,
+  "source": "https://www.openstreetmap.org/way/536736960",
+  "detail": "restaurant"
+ },
+ {
+  "name": "Stamart",
+  "area": "Ikoyi",
+  "cat": "Shopping",
+  "x": 1694,
+  "z": -3495,
+  "source": "https://www.openstreetmap.org/way/536736961",
+  "detail": "Glover Road · supermarket"
+ },
+ {
+  "name": "Uber Nigeria HQ",
+  "area": "Ikoyi",
+  "cat": "Offices",
+  "x": 3971,
+  "z": -3239,
+  "source": "https://www.openstreetmap.org/way/539288415",
+  "detail": "Onikoyi Road · company"
+ },
+ {
+  "name": "Police House",
+  "area": "Ikoyi",
+  "cat": "Landmarks",
+  "x": 3824,
+  "z": -3162,
+  "source": "https://www.openstreetmap.org/way/540869073",
+  "detail": "police"
+ },
+ {
+  "name": "Greenwood House School",
+  "area": "Ikoyi",
+  "cat": "Education",
+  "x": 3595,
+  "z": -4137,
+  "source": "https://www.openstreetmap.org/way/540869075",
+  "detail": "school"
+ },
+ {
+  "name": "Zenith Bank",
+  "area": "Ikoyi",
+  "cat": "Banks & ATMs",
+  "x": 1892,
+  "z": -3320,
+  "source": "https://www.openstreetmap.org/way/541770004",
+  "detail": "bank"
+ },
+ {
+  "name": "BG Gardens",
+  "area": "Ikoyi",
+  "cat": "Food & drink",
+  "x": 2277,
+  "z": -4493,
+  "source": "https://www.openstreetmap.org/way/543998062",
+  "detail": "restaurant"
+ },
+ {
+  "name": "The Rock Montessori School",
+  "area": "Lekki Phase 1",
+  "cat": "Education",
+  "x": 6404,
+  "z": -1845,
+  "source": "https://www.openstreetmap.org/way/544212470",
+  "detail": "school"
+ },
+ {
+  "name": "Enrico Mattei Italian International School Lagos",
+  "area": "Lekki Phase 1",
+  "cat": "Education",
+  "x": 5723,
+  "z": -2382,
+  "source": "https://www.openstreetmap.org/way/544212474",
+  "detail": "school"
+ },
+ {
+  "name": "Lekki Muslim Nursery and Primary School",
+  "area": "Lekki Phase 1",
+  "cat": "Landmarks",
+  "x": 6757,
+  "z": -1728,
+  "source": "https://www.openstreetmap.org/way/544212489",
+  "detail": "childcare"
+ },
+ {
+  "name": "Lagoon School",
+  "area": "Lekki Phase 1",
+  "cat": "Education",
+  "x": 5945,
+  "z": -1249,
+  "source": "https://www.openstreetmap.org/way/551350580",
+  "detail": "school"
+ },
+ {
+  "name": "Lekki British School",
+  "area": "Lekki Phase 1",
+  "cat": "Education",
+  "x": 6305,
+  "z": -2291,
+  "source": "https://www.openstreetmap.org/way/555290455",
+  "detail": "school"
+ },
+ {
+  "name": "Lekki British Junior School",
+  "area": "Lekki Phase 1",
+  "cat": "Education",
+  "x": 6355,
+  "z": -2410,
+  "source": "https://www.openstreetmap.org/way/555290499",
+  "detail": "school"
+ },
+ {
+  "name": "Divine Loaves and Pastries",
+  "area": "Lekki Phase 1",
+  "cat": "Food & drink",
+  "x": 6377,
+  "z": -2170,
+  "source": "https://www.openstreetmap.org/way/555290513",
+  "detail": "bakery"
+ },
+ {
+  "name": "Crisland School Lekki",
+  "area": "Lekki Phase 1",
+  "cat": "Education",
+  "x": 6241,
+  "z": -2607,
+  "source": "https://www.openstreetmap.org/way/555290536",
+  "detail": "Olubunmi Owa St · school"
+ },
+ {
+  "name": "Gold Cross Hospital - Bourdillon",
+  "area": "Ikoyi",
+  "cat": "Health",
+  "x": 2591,
+  "z": -2482,
+  "source": "https://www.openstreetmap.org/way/556508170",
+  "detail": "Bourdillon Road · hospital"
+ },
+ {
+  "name": "Sterling Bank",
+  "area": "Ikoyi",
+  "cat": "Banks & ATMs",
+  "x": 814,
+  "z": -2192,
+  "source": "https://www.openstreetmap.org/way/556872673",
+  "detail": "bank"
+ },
+ {
+  "name": "Corona Primary School Ikoyi",
+  "area": "Ikoyi",
+  "cat": "Education",
+  "x": 2545,
+  "z": -2295,
+  "source": "https://www.openstreetmap.org/way/560190818",
+  "detail": "Mekunwen Road · school"
+ },
+ {
+  "name": "Hope and Ireti Primary Schools",
+  "area": "Ikoyi",
+  "cat": "Education",
+  "x": 2485,
+  "z": -2287,
+  "source": "https://www.openstreetmap.org/way/560190843",
+  "detail": "Mekunwen Road · school"
+ },
+ {
+  "name": "Elion House Hotel",
+  "area": "Ikoyi",
+  "cat": "Hotels",
+  "x": 451,
+  "z": -3669,
+  "source": "https://www.openstreetmap.org/way/560577489",
+  "detail": "Agbeke Rotinwa Street · hotel"
+ },
+ {
+  "name": "The Wheatbaker Hotel",
+  "area": "Ikoyi",
+  "cat": "Hotels",
+  "x": 3504,
+  "z": -3342,
+  "source": "https://www.openstreetmap.org/way/567150382",
+  "detail": "Lawrence Road · hotel"
+ },
+ {
+  "name": "La Cour Boutique Hotel",
+  "area": "Ikoyi",
+  "cat": "Hotels",
+  "x": 2798,
+  "z": -2980,
+  "source": "https://www.openstreetmap.org/way/567150388",
+  "detail": "Femi Okunnu Road · hotel"
+ },
+ {
+  "name": "The George Hotel",
+  "area": "Ikoyi",
+  "cat": "Hotels",
+  "x": 2477,
+  "z": -3463,
+  "source": "https://www.openstreetmap.org/way/567150407",
+  "detail": "Lugard Avenue · hotel"
+ },
+ {
+  "name": "National Industrial Court of Nigeria",
+  "area": "Ikoyi",
+  "cat": "Landmarks",
+  "x": 2336,
+  "z": -3411,
+  "source": "https://www.openstreetmap.org/way/567150411",
+  "detail": "courthouse"
+ },
+ {
+  "name": "British Council in Lagos",
+  "area": "Ikoyi",
+  "cat": "Offices",
+  "x": 2255,
+  "z": -3199,
+  "source": "https://www.openstreetmap.org/way/567150414",
+  "detail": "Thompson Avenue · quango"
+ },
+ {
+  "name": "Southern Sun Ikoyi",
+  "area": "Ikoyi",
+  "cat": "Hotels",
+  "x": 1779,
+  "z": -3388,
+  "source": "https://www.openstreetmap.org/way/567150424",
+  "detail": "Alfred Rewane Road · hotel"
+ },
+ {
+  "name": "The Moorhouse Hotel",
+  "area": "Ikoyi",
+  "cat": "Hotels",
+  "x": 1143,
+  "z": -3420,
+  "source": "https://www.openstreetmap.org/way/567150448",
+  "detail": "Bankole Oki Street · hotel"
+ },
+ {
+  "name": "Federal High Court - Ikoyi",
+  "area": "Ikoyi",
+  "cat": "Landmarks",
+  "x": 3317,
+  "z": -1797,
+  "source": "https://www.openstreetmap.org/way/567150452",
+  "detail": "Oyinkan Abayomi Drive · courthouse"
+ },
+ {
+  "name": "Casa Lydia",
+  "area": "Ikoyi",
+  "cat": "Hotels",
+  "x": 1673,
+  "z": -3508,
+  "source": "https://www.openstreetmap.org/way/567150458",
+  "detail": "Glover Road · hotel"
+ },
+ {
+  "name": "Westwood Hotel Ikoyi",
+  "area": "Ikoyi",
+  "cat": "Hotels",
+  "x": -577,
+  "z": -2215,
+  "source": "https://www.openstreetmap.org/way/567150474",
+  "detail": "Awolowo Road · hotel"
+ },
+ {
+  "name": "Honorary Consulate of Ireland",
+  "area": "Ikoyi",
+  "cat": "Offices",
+  "x": 2059,
+  "z": -3590,
+  "source": "https://www.openstreetmap.org/way/568364466",
+  "detail": "Lugard Avenue · diplomatic"
+ },
+ {
+  "name": "Dover Hotel",
+  "area": "Lekki Phase 1",
+  "cat": "Hotels",
+  "x": 6350,
+  "z": -2597,
+  "source": "https://www.openstreetmap.org/way/568364469",
+  "detail": "Olubunmi Owa Street · hotel"
+ },
+ {
+  "name": "Lilygate Hotel",
+  "area": "Lekki Phase 1",
+  "cat": "Hotels",
+  "x": 6214,
+  "z": -2488,
+  "source": "https://www.openstreetmap.org/way/568364472",
+  "detail": "Olubunmi Owa Street · hotel"
+ },
+ {
+  "name": "Federal High Court of Nigeria, Lagos",
+  "area": "Ikoyi",
+  "cat": "Landmarks",
+  "x": 1968,
+  "z": -2246,
+  "source": "https://www.openstreetmap.org/way/570496112",
+  "detail": "Oyinkan Abayomi Drive · courthouse"
+ },
+ {
+  "name": "Consulate General of France in Lagos",
+  "area": "Ikoyi",
+  "cat": "Offices",
+  "x": 1891,
+  "z": -2208,
+  "source": "https://www.openstreetmap.org/way/570496122",
+  "detail": "Oyinkan Abayomi Drive · diplomatic"
+ },
+ {
+  "name": "Grace Garden Event Place",
+  "area": "Lekki Phase 1",
+  "cat": "Arts & leisure",
+  "x": 6343,
+  "z": -1565,
+  "source": "https://www.openstreetmap.org/way/570496212",
+  "detail": "events venue"
+ },
+ {
+  "name": "Trocadero Square",
+  "area": "Lekki Phase 1",
+  "cat": "Shopping",
+  "x": 6386,
+  "z": -1773,
+  "source": "https://www.openstreetmap.org/way/570496234",
+  "detail": "mall"
+ },
+ {
+  "name": "The Executive Spot & Hotel",
+  "area": "Ikoyi",
+  "cat": "Hotels",
+  "x": 2435,
+  "z": -3151,
+  "source": "https://www.openstreetmap.org/way/570559522",
+  "detail": "Glover Court · hotel"
+ },
+ {
+  "name": "Lagos State Judiciary",
+  "area": "Ikoyi",
+  "cat": "Offices",
+  "x": 2118,
+  "z": -2560,
+  "source": "https://www.openstreetmap.org/way/570559553",
+  "detail": "government"
+ },
+ {
+  "name": "Banana Island School",
+  "area": "Ikoyi",
+  "cat": "Education",
+  "x": 4419,
+  "z": -4462,
+  "source": "https://www.openstreetmap.org/way/570559570",
+  "detail": "227 Close · school"
+ },
+ {
+  "name": "St. John Paul II School",
+  "area": "Ikoyi",
+  "cat": "Education",
+  "x": 1459,
+  "z": -3670,
+  "source": "https://www.openstreetmap.org/way/570559588",
+  "detail": "Glover Road · school"
+ },
+ {
+  "name": "Home Science Association Nursery & Primary School Ikoyi",
+  "area": "Ikoyi",
+  "cat": "Education",
+  "x": 3453,
+  "z": -3073,
+  "source": "https://www.openstreetmap.org/way/570657230",
+  "detail": "Ruxton Street · school"
+ },
+ {
+  "name": "Nigerian Police State Marine HQ",
+  "area": "Ikoyi",
+  "cat": "Police & fire",
+  "x": -510,
+  "z": -2179,
+  "source": "https://www.openstreetmap.org/way/592191559",
+  "detail": "Awolowo Road · police"
+ },
+ {
+  "name": "Five Cowries Terminal",
+  "area": "Ikoyi",
+  "cat": "Transport",
+  "x": 1466,
+  "z": -2109,
+  "source": "https://www.openstreetmap.org/way/593494003",
+  "detail": "Falomo Roundabout · ferry terminal"
+ },
+ {
+  "name": "Texas Connection Ferries",
+  "area": "Ikoyi",
+  "cat": "Transport",
+  "x": 386,
+  "z": -4504,
+  "source": "https://www.openstreetmap.org/way/593494006",
+  "detail": "ferry terminal"
+ },
+ {
+  "name": "NNPC Fuel Station",
+  "area": "Ikoyi",
+  "cat": "Fuel",
+  "x": 1719,
+  "z": -3127,
+  "source": "https://www.openstreetmap.org/way/593494119",
+  "detail": "Alfred Rewane Road · fuel"
+ },
+ {
+  "name": "Eye Foundation Hospital & Laser Centre",
+  "area": "Lekki Phase 1",
+  "cat": "Health",
+  "x": 4673,
+  "z": -1782,
+  "source": "https://www.openstreetmap.org/way/595195260",
+  "detail": "hospital"
+ },
+ {
+  "name": "Mobil Fuel Station",
+  "area": "Ikoyi",
+  "cat": "Fuel",
+  "x": 532,
+  "z": -2112,
+  "source": "https://www.openstreetmap.org/way/597498711",
+  "detail": "Mobil · fuel"
+ },
+ {
+  "name": "Total Fuel Station",
+  "area": "Ikoyi",
+  "cat": "Fuel",
+  "x": 162,
+  "z": -2079,
+  "source": "https://www.openstreetmap.org/way/597498720",
+  "detail": "TotalEnergies · fuel"
+ },
+ {
+  "name": "Syrian Club",
+  "area": "Ikoyi",
+  "cat": "Landmarks",
+  "x": 404,
+  "z": -2411,
+  "source": "https://www.openstreetmap.org/way/597498725",
+  "detail": "Ribadu Road · community centre"
+ },
+ {
+  "name": "Oando Fuel Station",
+  "area": "Ikoyi",
+  "cat": "Fuel",
+  "x": 856,
+  "z": -2154,
+  "source": "https://www.openstreetmap.org/way/597498736",
+  "detail": "fuel"
+ },
+ {
+  "name": "Forte Oil Fuel Station",
+  "area": "Ikoyi",
+  "cat": "Fuel",
+  "x": 1420,
+  "z": -2307,
+  "source": "https://www.openstreetmap.org/way/597498740",
+  "detail": "fuel"
+ },
+ {
+  "name": "Forte Oil Fuel Station",
+  "area": "Ikoyi",
+  "cat": "Fuel",
+  "x": 1065,
+  "z": -2355,
+  "source": "https://www.openstreetmap.org/way/597498744",
+  "detail": "fuel"
+ },
+ {
+  "name": "The Belmonte Privé",
+  "area": "Ikoyi",
+  "cat": "Hotels",
+  "x": 3425,
+  "z": -2597,
+  "source": "https://www.openstreetmap.org/way/597498804",
+  "detail": "Bourdillon Road · hotel"
+ },
+ {
+  "name": "Ascon Fuel Station",
+  "area": "Lekki Phase 1",
+  "cat": "Fuel",
+  "x": 5316,
+  "z": -2546,
+  "source": "https://www.openstreetmap.org/way/598412430",
+  "detail": "fuel"
+ },
+ {
+  "name": "The Dome",
+  "area": "Lekki Phase 1",
+  "cat": "Faith",
+  "x": 7581,
+  "z": -2608,
+  "source": "https://www.openstreetmap.org/way/598412522",
+  "detail": "place of worship"
+ },
+ {
+  "name": "United Nations Information Centre",
+  "area": "Ikoyi",
+  "cat": "Offices",
+  "x": 1484,
+  "z": -2768,
+  "source": "https://www.openstreetmap.org/way/598999108",
+  "detail": "Alfred Rewane Road · diplomatic"
+ },
+ {
+  "name": "Federal Inland Revenue Service -- Lagos Office",
+  "area": "Ikoyi",
+  "cat": "Offices",
+  "x": -185,
+  "z": -2256,
+  "source": "https://www.openstreetmap.org/way/599933126",
+  "detail": "government"
+ },
+ {
+  "name": "Loshes Chocolate",
+  "area": "Lekki Phase 1",
+  "cat": "Shopping",
+  "x": 6511,
+  "z": -2370,
+  "source": "https://www.openstreetmap.org/way/610029912",
+  "detail": ""
+ },
+ {
+  "name": "Ethnic Heritage Centre",
+  "area": "Ikoyi",
+  "cat": "Landmarks",
+  "x": 726,
+  "z": -2014,
+  "source": "https://www.openstreetmap.org/way/625815343",
+  "detail": "Raymond Njoku Street · community centre"
+ },
+ {
+  "name": "Reeds & Scents",
+  "area": "Lekki Phase 1",
+  "cat": "Shopping",
+  "x": 6487,
+  "z": -2597,
+  "source": "https://www.openstreetmap.org/way/625815356",
+  "detail": ""
+ },
+ {
+  "name": "HealthPlus",
+  "area": "Lekki Phase 1",
+  "cat": "Health",
+  "x": 6489,
+  "z": -2585,
+  "source": "https://www.openstreetmap.org/way/625815357",
+  "detail": "pharmacy"
+ },
+ {
+  "name": "The House Café",
+  "area": "Lekki Phase 1",
+  "cat": "Food & drink",
+  "x": 6489,
+  "z": -2566,
+  "source": "https://www.openstreetmap.org/way/625815368",
+  "detail": "restaurant"
+ },
+ {
+  "name": "Oando Fuel Station",
+  "area": "Ikoyi",
+  "cat": "Fuel",
+  "x": -475,
+  "z": -2877,
+  "source": "https://www.openstreetmap.org/way/641988305",
+  "detail": "fuel"
+ },
+ {
+  "name": "Clear essence california spa & wellness resort",
+  "area": "Ikoyi",
+  "cat": "Hotels",
+  "x": 3816,
+  "z": -2988,
+  "source": "https://www.openstreetmap.org/way/653040824",
+  "detail": "Alexander Avenue · hotel"
+ },
+ {
+  "name": "Nigerian Police Hospital - Falomo",
+  "area": "Ikoyi",
+  "cat": "Health",
+  "x": 1665,
+  "z": -2151,
+  "source": "https://www.openstreetmap.org/way/659370489",
+  "detail": "hospital"
+ },
+ {
+  "name": "UNHCR Lagos",
+  "area": "Ikoyi",
+  "cat": "Offices",
+  "x": -398,
+  "z": -2252,
+  "source": "https://www.openstreetmap.org/way/738186621",
+  "detail": "ngo"
+ },
+ {
+  "name": "Obalende Bus Terminus",
+  "area": "Ikoyi",
+  "cat": "Transport",
+  "x": -585,
+  "z": -2895,
+  "source": "https://www.openstreetmap.org/way/738528609",
+  "detail": "bus station"
+ },
+ {
+  "name": "UBA",
+  "area": "Lekki Phase 1",
+  "cat": "Banks & ATMs",
+  "x": 6161,
+  "z": -2656,
+  "source": "https://www.openstreetmap.org/way/775899029",
+  "detail": "bank"
+ },
+ {
+  "name": "World Health Organization Lagos Office",
+  "area": "Ikoyi",
+  "cat": "Offices",
+  "x": 2011,
+  "z": -4172,
+  "source": "https://www.openstreetmap.org/way/789351024",
+  "detail": "Osborne Road · ngo"
+ },
+ {
+  "name": "Taipei Trade Office",
+  "area": "Ikoyi",
+  "cat": "Offices",
+  "x": 2340,
+  "z": -3689,
+  "source": "https://www.openstreetmap.org/way/789351036",
+  "detail": "Thompson Avenue · diplomatic"
+ },
+ {
+  "name": "Nigerian-British Chamber of Commerce",
+  "area": "Lekki Phase 1",
+  "cat": "Offices",
+  "x": 6282,
+  "z": -2478,
+  "source": "https://www.openstreetmap.org/way/793732352",
+  "detail": "quango"
+ },
+ {
+  "name": "Parktonian Hotel",
+  "area": "Lekki Phase 1",
+  "cat": "Hotels",
+  "x": 6125,
+  "z": -2645,
+  "source": "https://www.openstreetmap.org/way/793732387",
+  "detail": "Kayode Animashaun Street · hotel"
+ },
+ {
+  "name": "KFC",
+  "area": "Lekki Phase 1",
+  "cat": "Food & drink",
+  "x": 4582,
+  "z": -1877,
+  "source": "https://www.openstreetmap.org/way/848374714",
+  "detail": "Admiralty Way · fast food"
+ },
+ {
+  "name": "Parkview Astoria",
+  "area": "Ikoyi",
+  "cat": "Hotels",
+  "x": 3115,
+  "z": -4479,
+  "source": "https://www.openstreetmap.org/way/922935426",
+  "detail": "Prince Tayo Adesanya Street · hotel"
+ },
+ {
+  "name": "H21 Apartments and Lounge",
+  "area": "Lekki Phase 1",
+  "cat": "Landmarks",
+  "x": 5486,
+  "z": -1932,
+  "source": "https://www.openstreetmap.org/way/930433197",
+  "detail": "Chris Madueke Drive · apartment"
+ },
+ {
+  "name": "Miskay Boutique",
+  "area": "Lekki Phase 1",
+  "cat": "Shopping",
+  "x": 6961,
+  "z": -2158,
+  "source": "https://www.openstreetmap.org/way/941038668",
+  "detail": "Emma Abimbola Cole Street · mall"
+ },
+ {
+  "name": "The Greenhouse Lagos",
+  "area": "Ikoyi",
+  "cat": "Food & drink",
+  "x": 1523,
+  "z": -4068,
+  "source": "https://www.openstreetmap.org/way/1010161637",
+  "detail": "Oba Adeyinka Oyekan Avenue · restaurant"
+ },
+ {
+  "name": "Villa Angelia",
+  "area": "Ikoyi",
+  "cat": "Hotels",
+  "x": 1170,
+  "z": -2463,
+  "source": "https://www.openstreetmap.org/way/1042362236",
+  "detail": "Okunola Martins Close · hotel"
+ },
+ {
+  "name": "Boston Consulting Group",
+  "area": "Ikoyi",
+  "cat": "Offices",
+  "x": 1833,
+  "z": -3039,
+  "source": "https://www.openstreetmap.org/way/1246430196",
+  "detail": "Olumegbon Road · consulting"
+ },
+ {
+  "name": "Verdic Life Care Hospital",
+  "area": "Lekki Phase 1",
+  "cat": "Health",
+  "x": 6422,
+  "z": -975,
+  "source": "https://www.openstreetmap.org/way/1267887514",
+  "detail": "hospital"
+ },
+ {
+  "name": "The Dripped Collection",
+  "area": "Lekki Phase 1",
+  "cat": "Shopping",
+  "x": 6149,
+  "z": -2161,
+  "source": "https://www.openstreetmap.org/way/1268728999",
+  "detail": "Fola Osibo Street · fashion accessories"
+ },
+ {
+  "name": "89 Stakes Lifestyle",
+  "area": "Lekki Phase 1",
+  "cat": "Shopping",
+  "x": 7430,
+  "z": -2177,
+  "source": "https://www.openstreetmap.org/way/1269073017",
+  "detail": "Ayinde Akinmade Street · clothes"
+ },
+ {
+  "name": "Meadow Hall School",
+  "area": "Ikoyi",
+  "cat": "Education",
+  "x": 2676,
+  "z": -2298,
+  "source": "https://www.openstreetmap.org/way/1359909328",
+  "detail": "school"
+ },
+ {
+  "name": "Syrian Mosque",
+  "area": "Ikoyi",
+  "cat": "Faith",
+  "x": 398,
+  "z": -2367,
+  "source": "https://www.openstreetmap.org/way/1373912225",
+  "detail": "place of worship"
+ },
+ {
+  "name": "Alliance Francaise - Mike Adenuga Center",
+  "area": "Ikoyi",
+  "cat": "Education",
+  "x": 2017,
+  "z": -4068,
+  "source": "https://www.openstreetmap.org/way/1373912684",
+  "detail": "Osborne · school"
+ },
+ {
+  "name": "Falomo Shopping Mall",
+  "area": "Ikoyi",
+  "cat": "Shopping",
+  "x": 1572,
+  "z": -2368,
+  "source": "https://www.openstreetmap.org/way/1373912839",
+  "detail": "Alfred Rewane Road · mall"
+ },
+ {
+  "name": "Standard Chartered Bank",
+  "area": "Lekki Phase 1",
+  "cat": "Banks & ATMs",
+  "x": 6113,
+  "z": -934,
+  "source": "https://www.openstreetmap.org/relation/8334889",
+  "detail": "bank"
+ },
+ {
+  "name": "Ikoyi Park",
+  "area": "Ikoyi",
+  "cat": "Arts & leisure",
+  "x": 3491,
+  "z": -3893,
+  "source": "https://www.openstreetmap.org/node/501245159",
+  "detail": "park"
+ },
+ {
+  "name": "Zeina Suites",
+  "area": "Lekki Phase 1",
+  "cat": "Hotels",
+  "x": 7166,
+  "z": -3256,
+  "source": "https://www.openstreetmap.org/node/11455141093",
+  "detail": "General Ogomudia Road · hotel"
+ },
+ {
+  "name": "Ikoyi Club",
+  "area": "Ikoyi",
+  "cat": "Arts & leisure",
+  "x": 1593,
+  "z": -3196,
+  "source": "https://www.openstreetmap.org/node/12720623937",
+  "detail": "sports centre"
+ },
+ {
+  "name": "Ikoyi Club Golf Course",
+  "area": "Ikoyi",
+  "cat": "Arts & leisure",
+  "x": 942,
+  "z": -2871,
+  "source": "https://www.openstreetmap.org/way/146601504",
+  "detail": "golf course"
+ },
+ {
+  "name": "Lagos Polo Club",
+  "area": "Ikoyi",
+  "cat": "Landmarks",
+  "x": 868,
+  "z": -2437,
+  "source": "https://www.openstreetmap.org/way/482801281",
+  "detail": "pitch"
+ },
+ {
+  "name": "Lagos Motor Boat Club",
+  "area": "Ikoyi",
+  "cat": "Transport",
+  "x": -430,
+  "z": -2154,
+  "source": "https://www.openstreetmap.org/way/592191557",
+  "detail": "marina"
+ },
+ {
+  "name": "Ikoyi Club",
+  "area": "Ikoyi",
+  "cat": "Arts & leisure",
+  "x": 1059,
+  "z": -2879,
+  "source": "https://www.openstreetmap.org/way/1373911725",
+  "detail": "golf course"
+ },
+ {
+  "name": "Hartley's Falomo",
+  "area": "Ikoyi",
+  "cat": "Shopping",
+  "x": 1628,
+  "z": -2395,
+  "source": "https://www.openstreetmap.org/node/12720627720",
+  "detail": "Alfred Rewane Road · supermarket"
+ },
+ {
+  "name": "Ikoyi Club 1938",
+  "area": "Ikoyi",
+  "cat": "Landmarks",
+  "x": 1538,
+  "z": -3164,
+  "source": "https://www.openstreetmap.org/way/505948214",
+  "detail": "Ikoyi Club Road"
+ },
+ {
+  "name": "Kings Tower",
+  "area": "Ikoyi",
+  "cat": "Landmarks",
+  "x": 1967,
+  "z": -3487,
+  "source": "https://www.openstreetmap.org/way/524285992",
+  "detail": "commercial"
+ },
+ {
+  "name": "CBC Towers",
+  "area": "Lekki Phase 1",
+  "cat": "Landmarks",
+  "x": 6358,
+  "z": -2543,
+  "source": "https://www.openstreetmap.org/way/553342863",
+  "detail": "CBC Towers Street · office"
+ },
+ {
+  "name": "Ziuss",
+  "area": "Ikoyi",
+  "cat": "Landmarks",
+  "x": 803,
+  "z": -2187,
+  "source": "https://www.openstreetmap.org/way/556872674",
+  "detail": ""
+ },
+ {
+  "name": "Lennox Mall",
+  "area": "Lekki Phase 1",
+  "cat": "Landmarks",
+  "x": 4596,
+  "z": -1736,
+  "source": "https://www.openstreetmap.org/way/556872695",
+  "detail": "Admiralty Way · retail"
+ },
+ {
+  "name": "Bolanle Marinho Activity Center",
+  "area": "Ikoyi",
+  "cat": "Landmarks",
+  "x": 2435,
+  "z": -2298,
+  "source": "https://www.openstreetmap.org/way/560190820",
+  "detail": ""
+ },
+ {
+  "name": "4 Bourdillon",
+  "area": "Ikoyi",
+  "cat": "Landmarks",
+  "x": 2165,
+  "z": -2431,
+  "source": "https://www.openstreetmap.org/way/560207201",
+  "detail": ""
+ },
+ {
+  "name": "Labana Luxury Apartments",
+  "area": "Ikoyi",
+  "cat": "Landmarks",
+  "x": 1586,
+  "z": -3390,
+  "source": "https://www.openstreetmap.org/way/738512124",
+  "detail": ""
+ },
+ {
+  "name": "Nigerian Communications Commission -- Ikoyi Office",
+  "area": "Ikoyi",
+  "cat": "Utilities",
+  "x": 1332,
+  "z": -3343,
+  "source": "https://www.openstreetmap.org/way/738512125",
+  "detail": ""
+ },
+ {
+  "name": "88 HOMEWARES ACCESSORIES LIMITED",
+  "area": "Lekki Phase 1",
+  "cat": "Landmarks",
+  "x": 5314,
+  "z": -2628,
+  "source": "https://www.openstreetmap.org/way/927786825",
+  "detail": "Admiralty Way · commercial"
+ },
+ {
+  "name": "Pasadena Suites Lekki",
+  "area": "Lekki Phase 1",
+  "cat": "Landmarks",
+  "x": 5386,
+  "z": -2140,
+  "source": "https://www.openstreetmap.org/way/930436005",
+  "detail": "Rasheed Alaba Williams Street"
+ },
+ {
+  "name": "carwash",
+  "area": "Lekki Phase 1",
+  "cat": "Landmarks",
+  "x": 7538,
+  "z": -2102,
+  "source": "https://www.openstreetmap.org/way/1305974055",
+  "detail": "Oye Balogun Street · commercial"
+ }
+]

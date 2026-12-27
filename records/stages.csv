@@ -1,0 +1,19 @@
+stage,status,evidence,switch,change,off_frame,on_frame,performance_delta,regression,decision,rollback
+1,done in 0.6.2,docs/PERFORMANCE.md,?noperf=all,Profiler and ranked costs,,,,pass,keep,git v0.6.2
+2,done in 0.6.2,docs/PERFORMANCE.md,"?noperf=instances,merge",Spatial cells,,,software fps 4.47 to 7.66,pass,keep,
+3,partial,app/perf.js,,View ranges per object; no hysteresis; phone gate not run,,,,pass,keep,
+4,partial,docs/ROADS.md,?roads=old,Lost roundabout rings and junction points restored; centrelines kept,before-1.jpg,after-1.jpg,,pass,keep,?roads=old
+5,partial,records/survey.csv,,Two-direction footage sampled; sign wording not all checked,,,,,,
+6,partial,docs/STREET-REFERENCE.md,,"Civic, 1004, Law School done in 0.6.2; Radisson and Oriental need another pass",,,,,,
+7,done,docs/ROADS.md,?roads=old,"New asphalt, block and concrete surfaces; no crosswise streaks",before-5.jpg,after-5.jpg,"calls +5%, triangles +8% at 2,280 m",pass,keep,?roads=old
+8,done,docs/ROADS.md,?roads=old,"Kerb returns, footways, drains",before-0.jpg,after-0.jpg,,pass,keep,?roads=old
+9,done with generic parts,docs/ROADS.md,?roads=old,"Lights, signals, signs, walls, poles, planting",,,,pass,keep,?roads=old
+10,done in 0.6.2,,,,,,,,,
+11,done in 0.6.2 on Medium and above,,,,,,,,,
+12,done in 0.6.2 on High and Ultra,docs/ULTRA.md,,,,,,,,
+13,existing,,,No change,,,,,,
+14,partial,,,Leaves and spray from 0.6.2; Harmattan not built,,,,,,
+15,Ultra only,docs/ULTRA.md,,,,,,,,
+16,not changed,,,Handling kept. Reverse added to free driving only,,,,,,
+17,not started,,,,,,,,,
+18,not started,,,Release regression run instead,,,,,,
